@@ -108,6 +108,10 @@ def generate(name: str, cfg: dict) -> int:
             lines.append(f'movements: {w["movements"]}')
         if w.get("notes"):
             lines.append(f'notes: {yaml_scalar(w["notes"])}')
+        if w.get("background"):
+            lines.append(f'background: {yaml_scalar(w["background"])}')
+        if w.get("background_source"):
+            lines.append(f'background_source: {yaml_scalar(w["background_source"])}')
         lines.append("draft: false")
         lines.append("---")
         lines.append("")

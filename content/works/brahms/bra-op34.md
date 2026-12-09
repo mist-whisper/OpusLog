@@ -13,6 +13,9 @@ year: 1862–64
 genre_zh: 室内乐
 movements: 4
 notes: 另有双钢琴版 Op. 34b
+background: "此曲1862年始为弦乐五重奏，改作双钢琴奏鸣曲后，于1864年夏定稿为钢琴五重奏，题献给黑森的安娜公主，1865年出版。按英文维基百科，钢琴五重奏版于1868年耶稣受难日前约两周在巴黎首演。
+"
+background_source: Wikipedia (EN), Piano Quintet (Brahms)（中文维基百科无独立条目）
 draft: false
 ---
 

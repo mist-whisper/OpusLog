@@ -176,6 +176,9 @@ works:
   movements: 8
   version_count: 0
 - id: BRA-Op15
+  background: |
+    此曲始于1854年，最初为双钢琴奏鸣曲草稿，一度改作交响曲，1858年2月定稿为钢琴协奏曲。1859年1月22日，勃拉姆斯自任独奏、约瑟夫·约阿希姆指挥，在汉诺威宫廷剧院首演；五天后在莱比锡的演出遭到观众嘘声。
+  background_source: "中文维基百科《第1号钢琴协奏曲 (勃拉姆斯)》条目"
   opus: Op. 15
   title_zh: D小调第一钢琴协奏曲
   title_original: Piano Concerto No. 1 in D minor
@@ -212,6 +215,9 @@ works:
   version_count: 0
   notes: 女声合唱，配两支圆号与竖琴
 - id: BRA-Op18
+  background: |
+    1859至1860年，勃拉姆斯写成此曲，这是他第一部纯弦乐室内乐作品，由两把小提琴、两把中提琴与两把大提琴组成。1860年10月20日，该曲在汉诺威首演，由约瑟夫·约阿希姆领衔的六重奏演出；1862年由弗里茨·西姆罗克出版。
+  background_source: "Wikipedia (EN), String Sextet No. 1 (Brahms)（中文维基百科无独立条目）"
   opus: Op. 18
   title_zh: 降B大调第一弦乐六重奏
   title_original: String Sextet No. 1 in B-flat major
@@ -310,6 +316,9 @@ works:
   key: B-flat major
   notes: 25 段变奏与赋格
 - id: BRA-Op25
+  background: |
+    此曲作于1856至1861年间，为钢琴、小提琴、中提琴与大提琴而作。1861年，该曲在汉堡首演，克拉拉·舒曼担任钢琴；1862年11月16日，勃拉姆斯本人在维也纳与海尔梅斯贝格四重奏的成员合作演出了该曲。
+  background_source: "Wikipedia (EN), Piano Quartet No. 1 (Brahms)（中文维基百科无独立条目）"
   opus: Op. 25
   title_zh: G小调第一钢琴四重奏
   title_original: Piano Quartet No. 1 in G minor
@@ -413,6 +422,9 @@ works:
   version_count: 0
   notes: 玛加洛娜浪漫曲
 - id: BRA-Op34
+  background: |
+    此曲1862年始为弦乐五重奏，改作双钢琴奏鸣曲后，于1864年夏定稿为钢琴五重奏，题献给黑森的安娜公主，1865年出版。按英文维基百科，钢琴五重奏版于1868年耶稣受难日前约两周在巴黎首演。
+  background_source: "Wikipedia (EN), Piano Quintet (Brahms)（中文维基百科无独立条目）"
   opus: Op. 34
   title_zh: F小调钢琴五重奏
   title_original: Piano Quintet in F minor
@@ -542,6 +554,9 @@ works:
   movements: 12
   version_count: 0
 - id: BRA-Op45
+  background: |
+    此曲谱于1865至1868年间，歌词选自路德译本圣经经文，而非传统安魂弥撒经文，为合唱团、管弦乐团与女高音、男中音独唱而作。1867年12月1日，约翰·赫贝克在维也纳指挥了前三个乐章；1868年4月10日耶稣受难日，六个乐章的版本在不来梅主教座堂首演，勃拉姆斯亲自指挥，尤利乌斯·斯托克豪森担任男中音独唱。补写的第五乐章完成后，七个乐章的完整版于1869年2月18日在莱比锡布商大厦首演，由卡尔·莱内克指挥。
+  background_source: "中文维基百科《德意志安魂曲》条目"
   opus: Op. 45
   title_zh: 德意志安魂曲
   title_original: Ein deutsches Requiem
@@ -681,6 +696,9 @@ works:
   version_count: 0
   notes: 凯旋之歌
 - id: BRA-Op56
+  background: |
+    1873年夏，勃拉姆斯在巴伐利亚图青写成此曲，有管弦乐版（Op.56a）与双钢琴版（Op.56b）两个版本，主题取自一首当时归于海顿名下的管乐曲“圣安东尼众赞歌”，后世研究对其海顿作者身份存疑。1873年8月，勃拉姆斯与克拉拉·舒曼演奏了双钢琴版；同年11月2日，勃拉姆斯亲自指挥维也纳爱乐乐团在维也纳首演了管弦乐版。
+  background_source: "Wikipedia (EN), Variations on a Theme by Haydn（中文维基百科《海顿主题变奏曲》条目首演日期一致，但创作年份记为1870—1872年，两说不一，此处从英文维基）"
   opus: Op. 56
   title_zh: 海顿主题变奏曲
   title_original: Variations on a Theme by Haydn ("St. Anthony Variations") in B-flat major
@@ -818,6 +836,9 @@ works:
   version_count: 0
   key: B-flat major
 - id: BRA-Op68
+  background: |
+    草稿可追溯至1854至1855年，勃拉姆斯自称从草稿到完成历时21年，1876年完成时他已43岁。1876年11月4日，作品在卡尔斯鲁厄首演，由菲利克斯·奥托·德索夫指挥；三天后勃拉姆斯本人在曼海姆亲自指挥了该曲。
+  background_source: "中文维基百科《第1号交响曲 (勃拉姆斯)》条目"
   opus: Op. 68
   title_zh: C小调第一交响曲
   title_original: Symphony No. 1 in C minor
@@ -874,6 +895,9 @@ works:
   movements: 5
   version_count: 0
 - id: BRA-Op73
+  background: |
+    1877年夏，勃拉姆斯在韦尔特湖畔珀查赫度假期间写成此曲，第一乐章至9月24日已完成，创作速度远快于第一交响曲。1877年12月30日，汉斯·里希特指挥维也纳爱乐乐团在维也纳首演了该曲，原定12月9日的首演因故推迟。
+  background_source: "中文维基百科《第2号交响曲 (勃拉姆斯)》条目"
   opus: Op. 73
   title_zh: D大调第二交响曲
   title_original: Symphony No. 2 in D major
@@ -919,6 +943,9 @@ works:
   movements: 8
   version_count: 0
 - id: BRA-Op77
+  background: |
+    1878年，勃拉姆斯为小提琴家约瑟夫·约阿希姆写成此曲并题献给他，写作独奏声部时曾征求约阿希姆的意见。1879年1月1日，约阿希姆在莱比锡布商大厦首演该曲，勃拉姆斯亲自指挥；约阿希姆坚持以同为D大调的贝多芬小提琴协奏曲开场、以勃拉姆斯此曲压轴。
+  background_source: "中文维基百科《小提琴协奏曲 (勃拉姆斯)》条目"
   opus: Op. 77
   title_zh: D大调小提琴协奏曲
   title_original: Violin Concerto in D major
@@ -955,6 +982,9 @@ works:
   movements: 2
   version_count: 0
 - id: BRA-Op80
+  background: |
+    1880年夏，勃拉姆斯写成此曲，以答谢布雷斯劳大学授予他音乐荣誉博士学位，题献给该校。1881年1月4日，勃拉姆斯在布雷斯劳大学的特别集会上亲自指挥首演，并于同场接受学位。
+  background_source: "中文维基百科《大学庆典序曲》条目"
   opus: Op. 80
   title_zh: 学院节庆序曲
   title_original: Academic Festival Overture in C minor
@@ -967,6 +997,9 @@ works:
   version_count: 0
   key: C minor
 - id: BRA-Op81
+  background: |
+    1880年夏，勃拉姆斯与《大学庆典序曲》同时写成此曲，两首序曲一喜一悲、形成对比，但均无具体戏剧情节。1880年12月26日，该曲在维也纳首演，由汉斯·里希特指挥。
+  background_source: "中文维基百科《悲剧序曲》条目"
   opus: Op. 81
   title_zh: 悲剧序曲
   title_original: Tragic Overture in D minor
@@ -991,6 +1024,9 @@ works:
   version_count: 0
   notes: 挽歌
 - id: BRA-Op83
+  background: |
+    1878年开始构思，1881年7月在维也纳附近的普雷斯鲍姆完成，距第一钢琴协奏曲相隔22年，题献给他的老师爱德华·马克森。1881年11月9日，勃拉姆斯自任独奏，在布达佩斯雷多滕萨尔厅与布达佩斯爱乐乐团首演了该曲。
+  background_source: "中文维基百科《第2号钢琴协奏曲 (勃拉姆斯)》条目"
   opus: Op. 83
   title_zh: 降B大调第二钢琴协奏曲
   title_original: Piano Concerto No. 2 in B-flat major
@@ -1072,6 +1108,9 @@ works:
   version_count: 0
   notes: 帕耳开之歌
 - id: BRA-Op90
+  background: |
+    1883年夏，勃拉姆斯在威斯巴登写成此曲，距第二交响曲完成已近六年，期间他完成了小提琴协奏曲、两首序曲与第二钢琴协奏曲。1883年12月2日，汉斯·里希特指挥维也纳爱乐乐团在维也纳音乐协会大楼首演，里希特称之为勃拉姆斯的“英雄交响曲”。
+  background_source: "中文维基百科《第3号交响曲 (布拉姆斯)》条目"
   opus: Op. 90
   title_zh: F大调第三交响曲
   title_original: Symphony No. 3 in F major
@@ -1163,6 +1202,9 @@ works:
   movements: 6
   version_count: 0
 - id: BRA-Op98
+  background: |
+    勃拉姆斯在1884、1885两个夏天于米尔茨楚施拉格写成此曲，这是他的最后一部交响曲。1885年10月25日，勃拉姆斯本人在迈宁根亲自指挥迈宁根宫廷乐队首演了该曲。
+  background_source: "中文维基百科《第4号交响曲 (勃拉姆斯)》条目"
   opus: Op. 98
   title_zh: E小调第四交响曲
   title_original: Symphony No. 4 in E minor
@@ -1211,6 +1253,9 @@ works:
   version_count: 0
   key: C minor
 - id: BRA-Op102
+  background: |
+    1887年夏，勃拉姆斯在图恩写成此曲，这是他最后一部管弦乐作品，为大提琴家罗伯特·豪斯曼与久已疏远的老友约瑟夫·约阿希姆而作。1887年10月18日，两人在科隆居策尼希厅首演该曲，勃拉姆斯亲自指挥；此后两人在1887至1888乐季多次合作演出此曲。
+  background_source: "中文维基百科《双重协奏曲 (勃拉姆斯)》条目"
   opus: Op. 102
   title_zh: A小调双重协奏曲
   title_original: Concerto for Violin and Cello ("Double Concerto") in A minor
@@ -1361,6 +1406,9 @@ works:
   version_count: 0
   key: A minor
 - id: BRA-Op115
+  background: |
+    1891年，勃拉姆斯在听闻迈宁根宫廷乐团单簧管演奏家理查德·米尔菲尔德的演奏后，于巴特伊舍尔的夏天为他写成此曲与单簧管三重奏Op.114，此前他一度打算停止作曲。1891年11月24日，米尔菲尔德与约阿希姆四重奏在迈宁根作私人首演；公开首演于同年12月12日在柏林举行，仍由米尔菲尔德与约阿希姆四重奏演出。
+  background_source: "Wikipedia (EN), Clarinet Quintet (Brahms)（中文维基百科无独立条目）"
   opus: Op. 115
   title_zh: B小调单簧管五重奏
   title_original: Clarinet Quintet in B minor
@@ -1397,6 +1445,9 @@ works:
   version_count: 0
   notes: 间奏曲集
 - id: BRA-Op118
+  background: |
+    1893年，勃拉姆斯在巴特伊舍尔完成这组六首钢琴小品，题献给克拉拉·舒曼，包括四首间奏曲、一首叙事曲与一首浪漫曲。
+  background_source: "Wikipedia (EN), Six Pieces for Piano, Op. 118 (Brahms)（中文维基百科无独立条目）"
   opus: Op. 118
   title_zh: 六首钢琴小品
   title_original: Pieces (6)
@@ -1445,6 +1496,9 @@ works:
   version_count: 0
   key: E-flat major
 - id: BRA-Op121
+  background: |
+    1896年，勃拉姆斯在维也纳写成这组为低音声部与钢琴而作的四首歌曲，题献给马克斯·克林格，歌词均取自圣经，前三首出自旧约，第四首出自《哥林多前书》第13章。克拉拉·舒曼于1896年3月26日中风后，勃拉姆斯在同年5月7日自己生日当天完成此曲；1896年11月9日，男中音安东·西斯特曼斯与20岁的钢琴家科恩拉德·博斯在维也纳首演了该曲，作曲家在场。
+  background_source: "Wikipedia (EN), Vier ernste Gesänge（中文维基百科无独立条目）"
   opus: Op. 121
   title_zh: 四首严肃歌曲
   title_original: Vier ernste Gesänge
