@@ -1,0 +1,16 @@
+{{/* 全集索引：按体裁分组，每行中文大字 + 原文小字。入参 dict "works"（数据文件里的 works 列表）"genres"（体裁代码与中文名的 slice of dicts）"prefix"（作品页路径段，如 "brahms" / "dvorak"）。 */}}
+{{ $works := .works }}
+{{ $genres := .genres }}
+{{ $prefix := .prefix }}
+{{ partial "filter-bar.html" (dict "genres" $genres) }}
+{{ range $genres }}
+  {{ $group := where $works "genre" .code }}
+  {{ if $group }}
+    <h3 class="genre-heading">{{ .label }}（{{ len $group }} 首）</h3>
+    {{ range $group }}
+      {{ $url := printf "works/%s/%s/" $prefix (lower .id) | relLangURL }}
+      {{ partial "work-row.html" (dict "work" . "url" $url) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ partial "filter-script.html" . }}

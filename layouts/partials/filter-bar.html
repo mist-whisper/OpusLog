@@ -6,5 +6,5 @@
     <button class="filter-btn" data-genre="{{ .code }}" onclick="filterGenre('{{ .code }}', this)">{{ .label }}</button>
     {{ end }}
   </div>
-  <input class="filter-search" type="search" placeholder="搜中文名 / 原文 / 编号，如 Op.83" oninput="filterWorks(this)" aria-label="搜索作品">
+  <input class="filter-search" type="search" placeholder="搜中文名 / 原文 / 编号" oninput="filterWorks(this)" aria-label="搜索作品">
 </div>

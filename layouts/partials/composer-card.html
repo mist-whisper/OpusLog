@@ -5,6 +5,5 @@
   <p>{{ .blurb }}</p>
   <div>
     {{ if .count }}<span class="meta-badge">🎼 {{ .count }} 首作品</span>{{ end }}
-    {{ if eq .status "done" }}<span class="meta-badge">✅ 索引已整理</span>{{ else }}<span class="meta-badge coming">🕐 尚未整理</span>{{ end }}
   </div>
 </article>

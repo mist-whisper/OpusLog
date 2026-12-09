@@ -1,6 +1,6 @@
 {{/* 作品行：中文大字 + 原文小字 + 编号 + 年份 + 版本数。入参：dict "work"（data 文件里的一条）"url"（作品页链接，可空）。 */}}
 {{ $w := .work }}
-{{ $search := printf "%s %s %s %s %s" $w.title_zh $w.title_original $w.title_en $w.opus $w.id }}
+{{ $search := printf "%s %s %s %s %s %s" $w.title_zh $w.title_original $w.title_en $w.opus ($w.opus_alt | default "") $w.id }}
 <article class="work-row" data-genre="{{ $w.genre }}" data-search="{{ $search }}">
   {{ partial "work-title.html" (dict "title_zh" $w.title_zh "title_original" (or $w.title_original $w.title_en) "url" .url) }}
   <div class="work-meta">
