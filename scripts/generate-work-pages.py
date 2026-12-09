@@ -40,7 +40,7 @@ COMPOSERS = {
     "dvorak": {
         "data": ROOT / "data" / "works" / "dvorak.yaml",
         "out": ROOT / "content" / "works" / "dvorak",
-        "composer": "Antonín Dvořák (安东尼·德沃夏克)",
+        "composer": "Antonín Dvořák (安东宁·德沃夏克)",
         "era": "Romantic",
         "index_url": "composers/dvorak/",
         "index_label": "德沃夏克全集",

@@ -7,7 +7,7 @@ catalog_no: B. 2bis
 composer_key: "dvorak"
 composer_index_url: "composers/dvorak/"
 composer_index_label: "德沃夏克全集"
-composer: "Antonín Dvořák (安东尼·德沃夏克)"
+composer: "Antonín Dvořák (安东宁·德沃夏克)"
 era: "Romantic"
 year: 1859
 genre_zh: 钢琴
