@@ -1,0 +1,737 @@
+# 拉威尔全集索引 · 数据唯一来源
+# 译名规则：Apple Music 古典乐或中文维基百科等权威中文来源有译名的优先采用并标注 authoritative；
+# 没有的按通俗口径自译并标注 self-translated；拿不准的在 title_source_note 写“译名待核对”。不要把未核实的译名写成定论。
+# 作品页（content/works/ravel/）由 scripts/generate-work-pages.py 从本文件生成，
+# 不要手工改作品页，改这里再重新生成。
+# 计数口径：按套算一条；同一作品的本人改编版折叠为备注，不单列；
+# 排除遗失作品、草稿、未完成作品、罗马大奖赛应试曲（赋格与康塔塔，按习作口径排除）、
+# 他人作品或民歌改编（A 号）、未编号遗作。
+# 编号：M. 号为 Marcel Marnat 目录（《Maurice Ravel》，Fayard，1986），按作曲年代排序。
+# 编号异文：法文维基称目录至 M.85，英文维基另列 M.86《贞德》（未实现歌剧计划），两者均排除。
+# 体裁口径：芭蕾作品（《达芙妮与克洛埃》《鹅妈妈》芭蕾版、《圆舞曲》《波莱罗》《珍妮的扇子》开场号角）归入“芭蕾”组；
+# 从芭蕾抽出的管弦乐组曲（M.57a/M.57b）不单列，见原作备注；两部钢琴协奏曲归入“管弦乐”组；
+# 《茨冈》原版为小提琴与钢琴，归入“室内乐”组，管弦乐版见备注；
+# 《舍赫拉查德》序曲 M.17（序曲本身完整并单独演出）归入“管弦乐”组，与声乐套曲 M.41 不同作。
+# 被排除的 M. 号：
+#   M.1 钢琴奏鸣曲第一乐章（遗失，学生习作）；M.2 格里格主题变奏曲、M.3 舒曼主题变奏曲（学生习作）；
+#   M.11《巡游》（钢琴草稿）；M.18《奥林匹亚》（歌剧草稿，仅存片段）；M.20 赋格（遗失，罗马大奖赛应试）；
+#   M.22《卡利罗厄》（罗马大奖赛，部分遗失）；M.26 前奏曲与赋格（遗失）；
+#   M.31《塞弥拉弥斯》（学生比赛作品，部分遗失）；M.49《沉没的钟》（歌剧草稿）；
+#   M.59《阿西西的圣弗朗索瓦》（遗失）；M.66《七人一组》（钢琴与管弦乐草稿）；
+#   M.85《莫尔吉安》（清唱剧芭蕾草稿）；M.86《贞德》（未实现歌剧计划）；
+#   罗马大奖赛应试曲：M.23/M.24/M.27/M.32/M.36/M.44 赋格；
+#   M.25《众神的舞姬》、M.28《一切皆光明》、M.29《米拉》、M.33《夜》、M.34《阿尔西翁》、
+#   M.37《普罗旺斯的早晨》、M.38《阿丽莎》、M.45《黎明》康塔塔；
+#   A 号（A.1–A.26）全部排除：他人作品改编（如穆索尔斯基《图画展览会》管弦乐版、德彪西《牧神午后》改编）
+#   与民歌改编（如《希腊民歌五首》《民歌四首》《希伯来歌曲二首》）。
+# 折叠为备注、不单列的 M. 号：
+#   M.7a（《古风小步舞曲》管弦乐版）→ M.7；M.17a（《舍赫拉查德》序曲四手联弹原版）→ M.17；
+#   M.19a（《帕凡舞曲》管弦乐版）→ M.19；M.39a（《花之斗篷》管弦乐版）→ M.39；
+#   M.43a/M.43c（《镜子》管弦乐版）→ M.43；M.47a/M.47b（《玩具的圣诞节》管弦乐版）→ M.47；
+#   M.54a（《西班牙狂想曲》两架钢琴原版）→ M.54；M.56《睡美人的帕凡舞曲》→ M.60 第一首；
+#   M.57a/M.57b（《达芙妮与克洛埃》管弦乐组曲）、M.57c/M.57d（钢琴版）→ M.57；
+#   M.60a（《鹅妈妈》管弦乐版）→ M.60；M.61a《阿黛拉伊德》（《高贵而伤感的圆舞曲》芭蕾改编）→ M.61；
+#   M.64a（《马拉梅诗三首》声乐与钢琴版）→ M.64；M.68a（《库普兰之墓》管弦乐版）→ M.68；
+#   M.69a（《三首歌曲》声乐与钢琴版）→ M.69；M.72a/M.72b（《圆舞曲》钢琴版）→ M.72；
+#   M.73a（小提琴与大提琴奏鸣曲早期版本第一乐章）→ M.73；M.75a（《朗萨致其灵魂》管弦乐版）→ M.75；
+#   M.76a（《茨冈》管弦乐版）→ M.76；M.80a/M.80b（《珍妮的扇子》钢琴版）→ M.80；
+#   M.81a/M.81b（《波莱罗》钢琴版）→ M.81；M.82a（左手钢琴协奏曲两架钢琴版）→ M.82；
+#   M.83a（G 大调钢琴协奏曲两架钢琴版）→ M.83；M.84a（《唐吉诃德致杜尔西内亚》声乐与钢琴原版）→ M.84。
+composer: Maurice Ravel
+composer_zh: 莫里斯·拉威尔
+catalogue: 'M. 1–86（Marnat 目录，Marcel Marnat《Maurice Ravel》，Paris: Fayard，1986）'
+sources:
+- IMSLP, List of works by Maurice Ravel
+- Wikipedia (EN), List of compositions by Maurice Ravel
+- Wikipedia (FR), Liste des œuvres de Maurice Ravel
+- Wikipedia (ZH), 莫里斯·拉威尔（代表作品列表）
+- Apple Music Classical (CN), Ravel works（《夜之加斯帕尔》中译名）
+counting: 按套算一条；同一作品的本人改编版折叠为备注，不单列；排除遗失作品、草稿、未完成作品、罗马大奖赛应试曲、他人作品或民歌改编、未编号遗作
+works:
+- id: RAV-M4
+  opus: M. 4
+  title_zh: 为死去的女王而作的叙事曲
+  title_original: Ballade de la reine morte d'aimer
+  title_en: Ballad of the Queen Dead of Love
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1893'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 罗兰·德·马雷诗
+- id: RAV-M5
+  opus: M. 5
+  title_zh: 怪诞小夜曲
+  title_original: Sérénade grotesque
+  title_en: Grotesque Serenade
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“奇異的小夜曲”）
+  year: '1892–93'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: F-sharp minor
+  notes: 遗作，死后出版
+- id: RAV-M6
+  opus: M. 6
+  title_zh: 昏睡沉沉
+  title_original: Un grand sommeil noir
+  title_en: A Deep Dark Sleep
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1895'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  key: C-sharp minor
+  notes: 保罗·魏尔伦诗
+- id: RAV-M7
+  opus: M. 7
+  title_zh: 古风小步舞曲
+  title_original: Menuet antique
+  title_en: Menuet antique
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“古代小步舞曲”）
+  year: '1895'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: F-sharp minor
+  notes: 管弦乐版 M.7a（1929）
+- id: RAV-M8
+  opus: M. 8
+  title_zh: 哈巴涅拉舞曲
+  title_original: Habanera
+  title_en: Habanera
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“哈巴奈拉舞曲”）
+  year: '1895'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: F-sharp minor
+  notes: 两架钢琴；《耳边风景》第一首，后用作《西班牙狂想曲》第三乐章
+- id: RAV-M9
+  opus: M. 9
+  title_zh: 圣女
+  title_original: Sainte
+  title_en: Sainte
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1896'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 马拉梅诗
+- id: RAV-M10
+  opus: M. 10
+  title_zh: 安妮弹奏大键琴
+  title_original: "D'Anne jouant l'espinette"
+  title_en: Of Anne Playing the Spinet
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（克莱芒·马罗短诗二首之二）
+  year: '1896'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: RAV-M12
+  opus: M. 12
+  title_zh: 小提琴奏鸣曲第一号
+  title_original: Sonate No. 1
+  title_en: Violin Sonata No. 1
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（“小提琴奏鸣曲（遗作）”）
+  year: '1897'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: A minor
+  notes: 仅第一乐章，遗作出版
+- id: RAV-M13
+  opus: M. 13
+  title_zh: 钟声之间
+  title_original: Entre cloches
+  title_en: Between the Bells
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1897'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  notes: 两架钢琴；《耳边风景》第二首
+- id: RAV-M14
+  opus: M. 14
+  title_zh: D大调圆舞曲
+  title_original: Valse in D major
+  title_en: Waltz in D major
+  title_source: self-translated
+  title_source_note: 自译：按 Valse in D major 直译
+  year: '1898'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: D major
+  notes: 生前未出版
+- id: RAV-M15
+  opus: M. 15
+  title_zh: 纺车之歌
+  title_original: Chanson du rouet
+  title_en: Song of the Spinning Wheel
+  title_source: self-translated
+  title_source_note: 自译：按 Chanson du rouet 直译
+  year: '1898'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 勒孔特·德·利尔诗
+- id: RAV-M16
+  opus: M. 16
+  title_zh: 多么阴郁
+  title_original: Si morne!
+  title_en: How Gloomy!
+  title_source: self-translated
+  title_source_note: 自译：按 Si morne!（多么阴郁啊）直译；译名待核对
+  year: '1898'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 埃米尔·魏尔哈伦诗
+- id: RAV-M17
+  opus: M. 17
+  title_zh: 舍赫拉查德序曲
+  title_original: "Shéhérazade, Ouverture de féerie"
+  title_en: "Shéhérazade, Fairy Overture"
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“天方夜谭序曲”）
+  year: '1898'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 原为歌剧计划，仅序曲完成并单独演出；四手联弹原版 M.17a；与声乐套曲 M.41《天方夜谭》不同作
+- id: RAV-M19
+  opus: M. 19
+  title_zh: 悼念公主的帕凡舞曲
+  title_original: Pavane pour une infante défunte
+  title_en: Pavane for a Dead Princess
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1899'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  notes: 管弦乐版 M.19a（1910）
+- id: RAV-M21
+  opus: M. 21
+  title_zh: 安妮向我抛雪球
+  title_original: "D'Anne qui me jecta de la neige"
+  title_en: Of Anne Throwing Snow at Me
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（克莱芒·马罗短诗二首之一）
+  year: '1899'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: RAV-M30
+  opus: M. 30
+  title_zh: 水之嬉戏
+  title_original: "Jeux d'eau"
+  title_en: Water Games
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1901'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: E major
+- id: RAV-M35
+  opus: M. 35
+  title_zh: F大调弦乐四重奏曲
+  title_original: Quatuor à cordes en fa majeur
+  title_en: String Quartet in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1902–03'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F major
+- id: RAV-M39
+  opus: M. 39
+  title_zh: 花之斗篷歌曲
+  title_original: Manteau des fleurs
+  title_en: Mantle of Flowers
+  title_source: self-translated
+  title_source_note: 自译：按 Manteau de fleurs 直译；译名待核对
+  year: '1903'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 保罗·格拉沃莱诗；管弦乐版 M.39a
+- id: RAV-M40
+  opus: M. 40
+  title_zh: 小奏鸣曲
+  title_original: Sonatine
+  title_en: Sonatine
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1903–05'
+  genre: Piano
+  movements: 3
+  version_count: 0
+  key: F-sharp minor
+- id: RAV-M41
+  opus: M. 41
+  title_zh: 天方夜谭（声乐套曲）
+  title_original: Shéhérazade
+  title_en: Shéhérazade
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（别名“舍赫拉查德”）
+  year: '1903'
+  genre: Vocal
+  movements: 3
+  version_count: 0
+  notes: 三首：亚洲、魔笛、冷漠的人；特里斯坦·克林索尔诗；与序曲 M.17 不同作
+- id: RAV-M42
+  opus: M. 42
+  title_zh: 升C小调小步舞曲
+  title_original: Menuet en ut dièse mineur
+  title_en: Minuet in C-sharp minor
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1904'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: C-sharp minor
+- id: RAV-M43
+  opus: M. 43
+  title_zh: 镜
+  title_original: Miroirs
+  title_en: Mirrors
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1904–05'
+  genre: Piano
+  movements: 5
+  version_count: 0
+  notes: 五首：夜蛾、悲伤的鸟、海上孤舟、丑角的晨歌、钟之谷；管弦乐版 M.43a《海上孤舟》（1906）、M.43c《丑角的晨歌》（1918）
+- id: RAV-M46
+  opus: M. 46
+  title_zh: 序奏与快板
+  title_original: Introduction et Allegro
+  title_en: Introduction and Allegro
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1905'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+- id: RAV-M47
+  opus: M. 47
+  title_zh: 玩具的圣诞节
+  title_original: Noël des jouets
+  title_en: Christmas of the Toys
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1905'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 拉威尔自作词；管弦乐版 M.47a（1906）、M.47b（1913）
+- id: RAV-M48
+  opus: M. 48
+  title_zh: 来自海外的大风歌曲
+  title_original: "Les grands Vents venus d'outre-mer"
+  title_en: The Great Winds from Overseas
+  title_source: self-translated
+  title_source_note: 自译：按 Les grands Vents venus d'outre-mer 直译；译名待核对
+  year: '1906'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 亨利·德·雷尼耶诗
+- id: RAV-M50
+  opus: M. 50
+  title_zh: 自然史
+  title_original: Histoires naturelles
+  title_en: Natural Histories
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（别名“博物誌”）
+  year: '1906'
+  genre: Vocal
+  movements: 5
+  version_count: 0
+  notes: 五首：孔雀、蟋蟀、天鹅、翠鸟、珠鸡；儒勒·雷纳尔散文
+- id: RAV-M51
+  opus: M. 51
+  title_zh: 哈巴涅拉舞曲式的声乐练习
+  title_original: Vocalise-étude en forme de habanera
+  title_en: Vocalise-Study in the Form of a Habanera
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1907'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: RAV-M52
+  opus: M. 52
+  title_zh: 西班牙时光
+  title_original: "L'Heure espagnole"
+  title_en: The Spanish Hour
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（异名：西班牙时钟、西班牙时间）
+  year: '1907–11'
+  genre: Opera
+  movements: 1
+  version_count: 0
+  notes: 一幕音乐喜剧；弗朗克-诺安剧本
+- id: RAV-M53
+  opus: M. 53
+  title_zh: 草地上
+  title_original: "Sur l'herbe"
+  title_en: On the Grass
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1907'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 保罗·魏尔伦诗
+- id: RAV-M54
+  opus: M. 54
+  title_zh: 西班牙狂想曲
+  title_original: Rapsodie espagnole
+  title_en: Spanish Rhapsody
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1907'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  notes: 四首：夜的前奏曲、马拉加舞曲、哈巴涅拉舞曲、节日；两架钢琴原版 M.54a
+- id: RAV-M55
+  opus: M. 55
+  title_zh: 夜之加斯帕尔
+  title_original: Gaspard de la nuit
+  title_en: Gaspard of the Night
+  title_source: authoritative
+  title_source_note: 通用译名（Apple Music 古典乐亦作此名）；异名：夜之幽灵、夜之魔（中文维基）
+  year: '1908'
+  genre: Piano
+  movements: 3
+  version_count: 0
+  notes: 三首：水妖、绞刑架、斯卡博；据阿洛伊修斯·贝特朗诗
+- id: RAV-M57
+  opus: M. 57
+  title_zh: 达芙妮与克洛埃
+  title_original: Daphnis et Chloé
+  title_en: Daphnis and Chloe
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（异名：达夫尼与克罗伊）
+  year: '1909–12'
+  genre: Ballet
+  movements: 3
+  version_count: 0
+  notes: 芭蕾舞剧，三场；钢琴原版 M.57d（1910）；第一、第二管弦乐组曲 M.57a（1911）、M.57b（1913）
+- id: RAV-M58
+  opus: M. 58
+  title_zh: 海顿之名的小步舞曲
+  title_original: "Menuet sur le nom d'Haydn"
+  title_en: Minuet on the Name of Haydn
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1909'
+  genre: Piano
+  movements: 1
+  version_count: 0
+- id: RAV-M60
+  opus: M. 60
+  title_zh: 鹅妈妈（四手联弹）
+  title_original: Ma mère l'Oye
+  title_en: Mother Goose
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1908–10'
+  genre: Piano
+  movements: 5
+  version_count: 0
+  notes: 四手联弹，五首：睡美人的帕凡舞曲、拇指姑娘、丑姑娘——宝塔女皇、美女与野兽的对话、仙境花园；第一首同 M.56；管弦乐版 M.60a（1911）
+- id: RAV-M61
+  opus: M. 61
+  title_zh: 高贵而伤感的圆舞曲
+  title_original: Valses nobles et sentimentales
+  title_en: Noble and Sentimental Waltzes
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1911'
+  genre: Piano
+  movements: 8
+  version_count: 0
+  notes: 七首圆舞曲加尾声；芭蕾改编《阿黛拉伊德》M.61a（1912）
+- id: RAV-M62
+  opus: M. 62
+  title_zh: 鹅妈妈（芭蕾版）
+  title_original: Ma mère l'Oye
+  title_en: Mother Goose (ballet)
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（“鹅妈妈（全曲版本）”）
+  year: '1911–12'
+  genre: Ballet
+  movements: 1
+  version_count: 0
+  notes: 芭蕾舞剧；据四手联弹版 M.60 加写两首开场与四首间奏
+- id: RAV-M63
+  opus: M. 63
+  title_zh: 戏仿鲍罗亭、戏仿夏布里埃
+  title_original: À la manière de... Borodine, Chabrier
+  title_en: In the Manner of... Borodin, Chabrier
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1912–13'
+  genre: Piano
+  movements: 2
+  version_count: 0
+  notes: 两首：仿鲍罗亭圆舞曲、仿夏布里埃（据古诺《浮士德》咏叹调）
+- id: RAV-M64
+  opus: M. 64
+  title_zh: 马拉梅诗三首
+  title_original: Trois poèmes de Stéphane Mallarmé
+  title_en: Three Poems of Stéphane Mallarmé
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1913'
+  genre: Vocal
+  movements: 3
+  version_count: 0
+  notes: 三首：叹息、徒劳的请愿、从臀部与跳跃中涌现；声乐与钢琴版 M.64a
+- id: RAV-M65
+  opus: M. 65
+  title_zh: A小调前奏曲
+  title_original: Prélude
+  title_en: Prelude
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1913'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: A minor
+- id: RAV-M67
+  opus: M. 67
+  title_zh: A小调钢琴三重奏曲
+  title_original: Trio en la mineur
+  title_en: Piano Trio in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1914'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: RAV-M68
+  opus: M. 68
+  title_zh: 库普兰之墓
+  title_original: Le Tombeau de Couperin
+  title_en: The Tomb of Couperin
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1914–17'
+  genre: Piano
+  movements: 6
+  version_count: 0
+  notes: 六首：前奏曲、赋格、弗拉纳、里戈东、小步舞曲、托卡塔；管弦乐版 M.68a（1919，四首）
+- id: RAV-M69
+  opus: M. 69
+  title_zh: 三首歌曲（混声合唱）
+  title_original: Trois chansons
+  title_en: Three Songs
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“三首无伴奏香颂组曲”）
+  year: '1914–15'
+  genre: Choral
+  movements: 3
+  version_count: 0
+  notes: 三首：妮科莱特、天堂三只美鸟、轮舞；拉威尔自作词；声乐与钢琴版 M.69a（1915）
+- id: RAV-M70
+  opus: M. 70
+  title_zh: 扉页
+  title_original: Frontispice
+  title_en: Frontispiece
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1918'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  notes: 两架钢琴五手联弹；为里乔托·卡努杜《瓦尔达尔河之诗》而作
+- id: RAV-M71
+  opus: M. 71
+  title_zh: 小孩与魔法
+  title_original: "L'Enfant et les sortilèges"
+  title_en: The Child and the Spells
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（别名“小孩与魔咒”）
+  year: '1917–25'
+  genre: Opera
+  movements: 2
+  version_count: 0
+  notes: 抒情幻想，两场；科莱特剧本
+- id: RAV-M72
+  opus: M. 72
+  title_zh: 圆舞曲
+  title_original: La Valse
+  title_en: La Valse
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1919–20'
+  genre: Ballet
+  movements: 1
+  version_count: 0
+  notes: 舞剧诗；两架钢琴版 M.72a、钢琴独奏版 M.72b（1920）
+- id: RAV-M73
+  opus: M. 73
+  title_zh: 小提琴与大提琴奏鸣曲
+  title_original: Sonate pour violon et violoncelle
+  title_en: Sonata for Violin and Cello
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1920–22'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: RAV-M74
+  opus: M. 74
+  title_zh: 以佛瑞之名的摇篮曲
+  title_original: Berceuse sur le nom de Gabriel Fauré
+  title_en: Berceuse on the Name of Gabriel Fauré
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1922'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+- id: RAV-M75
+  opus: M. 75
+  title_zh: 朗萨致其灵魂歌曲
+  title_original: Ronsard à son âme
+  title_en: Ronsard to His Soul
+  title_source: self-translated
+  title_source_note: 自译：按 Ronsard à son âme 直译；译名待核对（朗萨/龙萨未定）
+  year: '1923–24'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 皮埃尔·德·龙萨诗；《龙萨之墓》合集之作；管弦乐版 M.75a（1935）
+- id: RAV-M76
+  opus: M. 76
+  title_zh: 茨冈狂想曲
+  title_original: Tzigane
+  title_en: Tzigane
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（“演奏会用狂想曲『茨冈狂想曲』”）
+  year: '1922–24'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  notes: 小提琴与钢琴原版；管弦乐版 M.76a（1924）
+- id: RAV-M77
+  opus: M. 77
+  title_zh: G大调小提琴奏鸣曲第二号
+  title_original: Sonate No. 2 en sol majeur
+  title_en: Violin Sonata No. 2 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1923–27'
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: G major
+  notes: 三乐章：小快板、布鲁斯（中板）、无穷动（快板）
+- id: RAV-M78
+  opus: M. 78
+  title_zh: 马达加斯加歌曲
+  title_original: Chansons madécasses
+  title_en: Madagascan Songs
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作“马达加斯加之歌”）
+  year: '1925–26'
+  genre: Vocal
+  movements: 3
+  version_count: 0
+  notes: 三首：纳昂多夫、奥阿、甜蜜；埃瓦里斯特·德·帕尔尼诗
+- id: RAV-M79
+  opus: M. 79
+  title_zh: 梦
+  title_original: Rêves
+  title_en: Dreams
+  title_source: self-translated
+  title_source_note: 自译：按 Rêves（梦）直译；译名待核对
+  year: '1927'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 莱昂-保尔·法尔格诗
+- id: RAV-M80
+  opus: M. 80
+  title_zh: 珍妮的扇子开场号角
+  title_original: "Fanfare pour L'éventail de Jeanne"
+  title_en: Fanfare for L'éventail de Jeanne
+  title_source: self-translated
+  title_source_note: 自译：中文维基只给出合集名《珍妮的扇子》；译名待核对
+  year: '1927'
+  genre: Ballet
+  movements: 1
+  version_count: 0
+  notes: 十位法国作曲家合集《珍妮的扇子》儿童芭蕾第一首（前奏曲）
+- id: RAV-M81
+  opus: M. 81
+  title_zh: 波莱罗
+  title_original: Boléro
+  title_en: Boléro
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1928'
+  genre: Ballet
+  movements: 1
+  version_count: 0
+  notes: 芭蕾舞剧；钢琴版 M.81a、四手联弹版 M.81b（1929）
+- id: RAV-M82
+  opus: M. 82
+  title_zh: D大调左手钢琴协奏曲
+  title_original: Concerto pour la main gauche
+  title_en: Concerto for the Left Hand
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1929–30'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: D major
+  notes: 单乐章；两架钢琴版 M.82a（1930）
+- id: RAV-M83
+  opus: M. 83
+  title_zh: G大调钢琴协奏曲
+  title_original: Concerto en sol majeur
+  title_en: Concerto in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目
+  year: '1929–31'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: G major
+  notes: 两架钢琴版 M.83a（1932）
+- id: RAV-M84
+  opus: M. 84
+  title_zh: 唐吉诃德致杜尔西内亚
+  title_original: Don Quichotte à Dulcinée
+  title_en: Don Quixote to Dulcinea
+  title_source: authoritative
+  title_source_note: 中文维基百科“莫里斯·拉威尔”条目（又作《唐吉诃德的情人》）
+  year: '1932–33'
+  genre: Vocal
+  movements: 3
+  version_count: 0
+  notes: 三首：浪漫曲、史诗歌、饮酒歌；保尔·莫朗词；原为电影配乐，未采用；仅三首完成；声乐与钢琴原版 M.84a

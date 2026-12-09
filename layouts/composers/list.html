@@ -11,5 +11,9 @@
   {{ $works := site.Data.works.dvorak.works }}
   <p class="section-sub">共 {{ len $works }} 首（Burghauser 目录 B. 1–206，按套计）。</p>
   {{ partial "works-index.html" (dict "works" $works "genres" (slice (dict "code" "Orchestral" "label" "管弦乐") (dict "code" "Opera" "label" "歌剧") (dict "code" "Chamber" "label" "室内乐") (dict "code" "Piano" "label" "钢琴") (dict "code" "Vocal" "label" "声乐") (dict "code" "Choral" "label" "合唱")) "prefix" "dvorak") }}
+{{ else if eq .Params.composer_key "ravel" }}
+  {{ $works := site.Data.works.ravel.works }}
+  <p class="section-sub">共 {{ len $works }} 首（Marnat 目录，按套计）。</p>
+  {{ partial "works-index.html" (dict "works" $works "genres" (slice (dict "code" "Orchestral" "label" "管弦乐") (dict "code" "Ballet" "label" "芭蕾") (dict "code" "Opera" "label" "歌剧") (dict "code" "Chamber" "label" "室内乐") (dict "code" "Piano" "label" "钢琴") (dict "code" "Vocal" "label" "声乐") (dict "code" "Choral" "label" "合唱")) "prefix" "ravel") }}
 {{ end }}
 {{ end }}

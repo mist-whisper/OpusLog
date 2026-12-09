@@ -24,6 +24,7 @@ title = 'OpusLog · 古典乐赏析与演出数字档案库'
   # 作品体裁中文映射（索引页分组用）
   [params.genres]
     Orchestral = '管弦乐'
+    Ballet = '芭蕾'
     Opera = '歌剧'
     Chamber = '室内乐'
     Piano = '钢琴'

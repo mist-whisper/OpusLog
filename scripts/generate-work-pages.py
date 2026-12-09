@@ -4,7 +4,7 @@
 数据文件是唯一来源；作品页是生成物，不要手工改，
 改数据文件后重新跑本脚本：
 
-    python3 scripts/generate-work-pages.py [brahms|dvorak]
+    python3 scripts/generate-work-pages.py [brahms|dvorak|ravel]
 
 不带参数时两边都生成。本脚本会删掉目标目录下所有 .md 后重新生成，
 因此手工写在作品页里的内容会被覆盖——版本对照请先填进数据文件
@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 GENRE_ZH = {
     "Orchestral": "管弦乐",
+    "Ballet": "芭蕾",
     "Opera": "歌剧",
     "Chamber": "室内乐",
     "Piano": "钢琴",
@@ -44,6 +45,14 @@ COMPOSERS = {
         "index_url": "composers/dvorak/",
         "index_label": "德沃夏克全集",
     },
+    "ravel": {
+        "data": ROOT / "data" / "works" / "ravel.yaml",
+        "out": ROOT / "content" / "works" / "ravel",
+        "composer": "Maurice Ravel (莫里斯·拉威尔)",
+        "era": "Impressionism",
+        "index_url": "composers/ravel/",
+        "index_label": "拉威尔全集",
+    },
 }
 
 
@@ -66,7 +75,7 @@ def yaml_scalar(value):
 
 
 def catalog_str(w) -> str:
-    """正文里的编号：勃拉姆斯用 Op. 号；德沃夏克用 B. 号为主、Op. 号为辅。"""
+    """正文里的编号：勃拉姆斯用 Op. 号；德沃夏克用 B. 号为主、Op. 号为辅；拉威尔用 M. 号。"""
     opus = w["opus"]
     alt = w.get("opus_alt") or ""
     return f"{opus}（{alt}）" if alt else opus

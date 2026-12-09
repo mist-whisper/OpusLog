@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{ $brahms := site.Data.works.brahms.works }}
 {{ $dvorak := site.Data.works.dvorak.works }}
+{{ $ravel := site.Data.works.ravel.works }}
 {{ $notes := where .Site.RegularPages "Section" "notes" }}
 
 <!-- 1. 统计看板 -->
@@ -12,6 +13,10 @@
   <div class="stat-card">
     <div class="stat-num">{{ len $dvorak }}</div>
     <div class="stat-label">🎼 德沃夏克全集</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">{{ len $ravel }}</div>
+    <div class="stat-label">🎼 拉威尔全集</div>
   </div>
   <div class="stat-card">
     <div class="stat-num">{{ len $notes }}</div>
@@ -28,7 +33,7 @@
 <div class="composer-grid">
   {{ partial "composer-card.html" (dict "name_zh" "勃拉姆斯" "name_original" "Johannes Brahms (1833–1897)" "url" "composers/brahms/" "count" (len $brahms) "blurb" "四首交响曲、两首钢琴协奏曲、一首小提琴协奏曲与德意志安魂曲；Op. 1–122 加 WoO，按套计 139 首。") }}
   {{ partial "composer-card.html" (dict "name_zh" "德沃夏克" "name_original" "Antonín Dvořák (1841–1904)" "url" "composers/dvorak/" "count" (len $dvorak) "blurb" "九首交响曲、十一部歌剧；《自新世界》交响曲、大提琴协奏曲与《斯拉夫舞曲》。") }}
-  {{ partial "composer-card.html" (dict "name_zh" "拉威尔" "name_original" "Maurice Ravel (1875–1937)" "url" "composers/ravel/" "count" 0 "blurb" "《夜之加斯帕尔》《达芙妮与克洛埃》《波莱罗》。") }}
+  {{ partial "composer-card.html" (dict "name_zh" "拉威尔" "name_original" "Maurice Ravel (1875–1937)" "url" "composers/ravel/" "count" (len $ravel) "blurb" "《波莱罗》《达芙妮与克洛埃》《夜之加斯帕尔》；两部钢琴协奏曲、两部歌剧。") }}
 </div>
 
 <!-- 3. 最新笔记 -->
