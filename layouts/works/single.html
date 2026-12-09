@@ -2,7 +2,7 @@
 <article>
   <div class="breadcrumb">
     <a href="{{ .Site.BaseURL }}">首页</a> /
-    <a href="{{ "composers/brahms/" | relLangURL }}">勃拉姆斯全集</a> / 作品详情
+    <a href="{{ .Params.composer_index_url | relLangURL }}">{{ .Params.composer_index_label }}</a> / 作品详情
   </div>
 
   {{/* 作品标题：中文大字 + 原文小字（字号由 main.css 控制，勿用内联样式，否则移动端断点改不動） */}}
@@ -24,9 +24,5 @@
     {{ range $related }}{{ partial "archive-card.html" . }}{{ end }}
   </div>
   {{ end }}
-
-  <div class="article-foot">
-    索引编号：{{ .Params.work_id }} | 数据来源：data/works/brahms.yaml（译名标注见该文件）
-  </div>
 </article>
 {{ end }}

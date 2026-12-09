@@ -4,6 +4,9 @@ title_zh: G大调第一小提琴奏鸣曲
 title_original: "Violin Sonata No. 1 (\"Rain\") in G major"
 work_id: BRA-Op78
 catalog_no: Op. 78
+composer_key: "brahms"
+composer_index_url: "composers/brahms/"
+composer_index_label: "勃拉姆斯全集"
 composer: "Johannes Brahms (约翰内斯·勃拉姆斯)"
 era: "Romantic"
 year: 1878–79
@@ -14,5 +17,3 @@ draft: false
 ---
 
 G大调第一小提琴奏鸣曲（Violin Sonata No. 1 ("Rain") in G major），Op. 78。
-
-版本对照见本页“名盘演绎版本横向对比”一节；相关笔记见页底。

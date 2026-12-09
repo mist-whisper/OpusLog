@@ -4,6 +4,9 @@ title_zh: 八首歌曲
 title_original: Lieder and Songs (8)
 work_id: BRA-Op57
 catalog_no: Op. 57
+composer_key: "brahms"
+composer_index_url: "composers/brahms/"
+composer_index_label: "勃拉姆斯全集"
 composer: "Johannes Brahms (约翰内斯·勃拉姆斯)"
 era: "Romantic"
 year: 1871
@@ -13,5 +16,3 @@ draft: false
 ---
 
 八首歌曲（Lieder and Songs (8)），Op. 57。
-
-版本对照见本页“名盘演绎版本横向对比”一节；相关笔记见页底。

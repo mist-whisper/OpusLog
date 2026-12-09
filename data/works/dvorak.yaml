@@ -1,0 +1,2289 @@
+# 德沃夏克全集索引 · 数据唯一来源
+# 译名规则：Apple Music 古典乐或中文维基百科等权威中文来源有译名的优先采用并标注 authoritative；
+# 没有的按通俗口径自译并标注 self-translated。不要把未核实的译名写成定论。
+# 作品页（content/works/dvorak/）由 scripts/generate-work-pages.py 从本文件生成，
+# 不要手工改作品页，改这里再重新生成。
+# 计数口径：按套算一条；同一作品的本人改编版折叠为备注，不单列；
+# 排除遗失作品、草稿、他人作品或民歌改编、习作类。500 系列（钢琴改编版、声乐谱）均为同一作品的改编版，不单列。
+# 例外：斯拉夫舞曲两集以管弦乐版 B.83/B.147 为条目（四手联弹原版 B.78/B.145 见备注）；
+# 其余双版本作品均以最早的 B. 号为条目，改编版见备注。
+# 歌剧 11 部：B.205《圣卢德米拉》为清唱剧 B.144 的 1901 年歌剧改编版（第二版），计入歌剧；
+# 《水仙女》为 B.203/Op. 114（非 B.205）。
+# 被排除的 B. 号：
+#   B.2 降B大调弥撒（遗失）；B.4《女竖琴手》（遗失）；B.5 管弦乐波尔卡（遗失）；B.6 加洛普（遗失）；
+#   B.14 降B小调单簧管五重奏（遗失）；B.20 F小调大提琴奏鸣曲（遗失）；B.25/B.26 钢琴三重奏（遗失）；
+#   B.31 三首夜曲（第 1、3 首遗失，仅第 2 首《五月之夜》以片段存世，其素材用于 B.98 第 5 首）；
+#   B.33 A小调小提琴奏鸣曲（遗失）；B.35《罗密欧与朱丽叶》序曲（遗失）；B.36 八重奏（遗失）；
+#   B.84a 三首现代希腊歌曲管弦乐版（遗失）；B.140《野鸭》（遗失，民歌改编）；
+#   B.302 八首前奏曲与赋格（1859 年管风琴学校习作）；B.303 变奏主题（草稿）；
+#   B.601 两首爱尔兰歌曲、B.602 匈牙利舞曲（勃拉姆斯）、B.603 十六首俄罗斯歌曲、
+#   B.604《啊，这爱情》（约瑟夫·列夫）、B.605《故乡的老人们》（史蒂芬·福斯特）、B.606 高音波尔卡（均为他人作品或民歌改编）。
+# 折叠为备注、不单列的 B. 号：
+#   B.22/B.43（《国王与烧炭工》钢琴联篇）→ B.21；B.39（《浪漫曲》管弦乐版）→ B.38；
+#   B.42/B.115/B.151（《国王与烧炭工》第二版、插曲、第三幕修订）→ B.21；
+#   B.48a/B.48b（《夜曲》改编版）→ B.47；B.61b（《晚歌》另一组）→ B.61；
+#   B.78（斯拉夫舞曲第一集四手联弹原版）→ B.83；B.90（《玛祖卡》管弦乐版）→ B.89；
+#   B.95b bis → B.95b；B.96（小提琴协奏曲初版）→ B.108；B.98（《剪影》修订版）→ B.32；
+#   B.102/B.134（《白山后裔》修订版）→ B.27；B.105（《圆舞曲》弦乐四重奏改编）→ B.101；
+#   B.107（摩拉维亚二重唱女声合唱版）→ B.60/B.62；B.122（《传奇》管弦乐版）→ B.117；
+#   B.123/B.124/B.152/B.160（《柏树》修订与改编版）→ B.11；B.128（《晚歌》声乐与管弦乐版）→ B.61；
+#   B.145（斯拉夫舞曲第二集四手联弹原版）→ B.147；B.150（《浪漫小品》）→ B.149；
+#   B.154（《诗篇第149篇》混声合唱版）→ B.91；B.170/B.172（斯拉夫舞曲改编）→ B.83；
+#   B.173/B.182（《寂静的森林》改编版）→ B.133；B.175（《弥撒》管弦乐版）→ B.153；
+#   B.181（《回旋曲》管弦乐版）→ B.171；B.186（《德米特里》第二版）→ B.127；
+#   B.189（《圣经之歌》管弦乐版）→ B.185；B.190（《美国组曲》管弦乐版）→ B.184；
+#   B.200（《雅各宾》第三幕修订）→ B.159；B.511/B.515（四手联弹版）→ B.132/B.57。
+# 编号异文：B.84（IMSLP）即英文维基的 B.84b；B.128bis（英文维基）即 IMSLP 的 B.128a。
+composer: Antonín Dvořák
+composer_zh: 安东宁·德沃夏克
+catalogue: 'B. 1–206（Burghauser 目录，Jarmil Burghauser《Antonín Dvořák: Thematicky Katalog》第 2 版，Prague: Supraphon，1996）'
+sources:
+- IMSLP, List of works by Antonín Dvořák
+- Wikipedia (EN), List of compositions by Antonín Dvořák
+- Wikipedia (EN), List of compositions by Antonín Dvořák by genre
+- Wikipedia (ZH), 德沃夏克作品列表
+- Apple Music Classical (CN), Dvořák works（《吉普赛之歌》《幽默曲》中译名）
+counting: 按套算一条；同一作品的本人改编版折叠为备注，不单列；排除遗失作品、草稿、他人作品或民歌改编、习作类；斯拉夫舞曲两集以管弦乐版 B.83/B.147 为条目
+works:
+- id: DVO-B1
+  opus: B. 1
+  title_zh: 勿忘我波尔卡
+  title_original: Polka pomněnka
+  title_en: Forget-me-not Polka in C major
+  title_source: self-translated
+  title_source_note: 自译：勿忘我花名直译 + 波尔卡
+  year: '1854'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: C major
+  notes: 三重奏段落出自 A. 利曼（IMSLP）
+- id: DVO-B2bis
+  opus: B. 2bis
+  title_zh: 徒步波尔卡
+  title_original: Polka per pedes
+  title_en: Per Pedes Polka
+  title_source: self-translated
+  title_source_note: 自译：per pedes（拉丁语“步行”）直译；译名待核对
+  year: '1859'
+  genre: Piano
+  movements: 1
+  version_count: 0
+- id: DVO-B3
+  opus: B. 3
+  title_zh: E大调波尔卡
+  title_original: Polka E dur
+  title_en: Polka in E major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 波尔卡
+  year: '1860'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: E major
+  notes: 存疑作品（IMSLP 标注 doubtful）
+- id: DVO-B7
+  opus: B. 7
+  opus_alt: Op. 1
+  title_zh: A小调第一弦乐五重奏
+  title_original: Smyčcový kvintet č. 1 a moll
+  title_en: String Quintet No. 1 in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1861'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: DVO-B8
+  opus: B. 8
+  opus_alt: Op. 2
+  title_zh: A大调第一弦乐四重奏
+  title_original: Smyčcový kvartet č. 1 A dur
+  title_en: String Quartet No. 1 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1862'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A major
+- id: DVO-B9
+  opus: B. 9
+  title_zh: C小调第一交响曲《兹洛尼斯的钟声》
+  title_original: Symfonie č. 1 c moll „Zlonické zvony“
+  title_en: Symphony No. 1 in C minor, 'The Bells of Zlonice'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1865'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: C minor
+  notes: 又名《兹洛尼采的钟声》
+- id: DVO-B10
+  opus: B. 10
+  title_zh: A大调大提琴协奏曲
+  title_original: Koncert pro violoncello a orchestr A dur
+  title_en: Cello Concerto in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1865'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: A major
+  notes: 未完成（仅大提琴与钢琴版），管弦乐版由布格豪瑟 1973 年配器
+- id: DVO-B11
+  opus: B. 11
+  title_zh: 柏树（十八首歌曲）
+  title_original: Cypřiše
+  title_en: Cypresses (18 Songs)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1865'
+  genre: Vocal
+  movements: 18
+  version_count: 0
+  notes: 1881–82 年修订选曲为 B.123/B.124，1887 年改编弦乐四重奏版《歌曲回响》B.152，1888 年修订为《爱情歌曲》B.160（Op. 83）
+- id: DVO-B12
+  opus: B. 12
+  opus_alt: Op. 4
+  title_zh: 降B大调第二交响曲
+  title_original: Symfonie č. 2 B dur
+  title_en: Symphony No. 2 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1865, rev. 1887
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: B-flat major
+  notes: 1887 年修订
+- id: DVO-B13
+  opus: B. 13
+  title_zh: 两首男中音歌曲
+  title_original: Dvě písně pro baryton a klavír
+  title_en: 2 Songs for Baritone and Piano
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 男中音歌曲
+  year: '1865'
+  genre: Vocal
+  movements: 2
+  version_count: 0
+- id: DVO-B15
+  opus: B. 15
+  title_zh: 七首间奏曲
+  title_original: Sedm meziaktních skladeb
+  title_en: 7 Interludes
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 间奏曲
+  year: '1867'
+  genre: Orchestral
+  movements: 7
+  version_count: 0
+  notes: IMSLP 仅列 6 首，曲数待核对
+- id: DVO-B15bis
+  opus: B. 15bis
+  title_zh: 小夜曲
+  title_original: Serenáda
+  title_en: Serenade
+  title_source: self-translated
+  title_source_note: 自译：Serenáda 直译
+  year: '1867'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  notes: 长笛、小提琴、中提琴与三角铁
+- id: DVO-B16
+  opus: B. 16
+  title_zh: 阿尔弗雷德
+  title_original: Alfred
+  title_en: Alfred
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1870'
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 三幕英雄歌剧
+- id: DVO-B16a
+  opus: B. 16a
+  title_zh: 悲剧序曲
+  title_original: Tragická ouvertura b moll
+  title_en: Tragic Overture in B-flat minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1870'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: B-flat minor
+  notes: 歌剧《阿尔弗雷德》序曲，另作音乐会序曲演出
+- id: DVO-B17
+  opus: B. 17
+  title_zh: 降B大调第二弦乐四重奏
+  title_original: Smyčcový kvartet č. 2 B dur
+  title_en: String Quartet No. 2 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1869'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B-flat major
+  notes: 作曲家曾以为乐谱已毁
+- id: DVO-B18
+  opus: B. 18
+  title_zh: D大调第三弦乐四重奏
+  title_original: Smyčcový kvartet č. 3 D dur
+  title_en: String Quartet No. 3 in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1869'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: D major
+  notes: 作曲家曾以为乐谱已毁
+- id: DVO-B19
+  opus: B. 19
+  title_zh: E小调第四弦乐四重奏
+  title_original: Smyčcový kvartet č. 4 e moll
+  title_en: String Quartet No. 4 in E minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1870'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E minor
+  notes: 作曲家曾以为乐谱已毁；第二乐章后改编为 B.47《夜曲》
+- id: DVO-B21
+  opus: B. 21
+  opus_alt: Op. 14
+  title_zh: 国王与烧炭工
+  title_original: Král a uhlíř
+  title_en: King and Charcoal Burner
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1871, rev. 1874, 1887
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 第一版；第二版 B.42（1874），第三幕修订版 B.151（1887）；钢琴联篇 B.22、B.43 为本剧主题改编；插曲《马加什王叙事曲》B.115 后补
+- id: DVO-B21a
+  opus: B. 21a
+  opus_alt: Op. 14/0
+  title_zh: F大调音乐会序曲
+  title_original: Koncertní ouvertura F dur
+  title_en: Concert Overture in F major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 音乐会序曲
+  year: '1871'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: F major
+  notes: 歌剧《国王与烧炭工》第一版音乐会序曲
+- id: DVO-B23
+  opus: B. 23
+  opus_alt: Op. 9
+  title_zh: 克拉诺霍尔斯卡诗歌曲（五首）
+  title_original: Písně na slova Elišky Krásnohorské
+  title_en: Songs on Words by Eliška Krásnohorská (5)
+  title_source: self-translated
+  title_source_note: 自译：按诗作者 + 歌曲；译名待核对
+  year: '1871'
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: DVO-B24
+  opus: B. 24
+  opus_alt: Op. 5
+  title_zh: 孤儿
+  title_original: Sirotek
+  title_en: The Orphan
+  title_source: self-translated
+  title_source_note: 自译：Sirotek 直译
+  year: '1871'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: DVO-B24bis
+  opus: B. 24bis
+  title_zh: 迷迭香
+  title_original: Rozmarýna
+  title_en: Rosmarine
+  title_source: self-translated
+  title_source_note: 自译：Rozmarýna（迷迭香）直译；译名待核对
+  year: '1871'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 与 B.24 同组
+- id: DVO-B27
+  opus: B. 27
+  opus_alt: Op. 30
+  title_zh: 白山后裔
+  title_original: Dědicové bílé hory
+  title_en: The Heirs of the White Mountain
+  title_source: self-translated
+  title_source_note: 自译：Dědicové bílé hory 直译；译名待核对
+  year: 1872, rev. 1880, 1883
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 1880 年第一次修订 B.102，1883 年第二次修订 B.134
+- id: DVO-B28
+  opus: B. 28
+  opus_alt: Op. 5
+  title_zh: A大调第一钢琴五重奏
+  title_original: Klavírní kvintet č. 1 A dur
+  title_en: Piano Quintet No. 1 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1872'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A major
+- id: DVO-B29
+  opus: B. 29
+  opus_alt: Op. 6
+  title_zh: 塞尔维亚民歌四首歌曲
+  title_original: Čtyři písně na slova srbské lidové poezie
+  title_en: 4 Songs on Serbian Folk Poems
+  title_source: self-translated
+  title_source_note: 自译：按来源 + 歌曲；译名待核对
+  year: '1872'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: DVO-B30
+  opus: B. 30
+  opus_alt: Op. 7
+  title_zh: “女王宫廷”手稿歌曲（六首）
+  title_original: Písně z rukopisu „Královédvorského“
+  title_en: Songs from the 'Dvůr Králové' Manuscript (6)
+  title_source: self-translated
+  title_source_note: 自译：按手稿名 + 歌曲；译名待核对
+  year: '1872'
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: DVO-B32
+  opus: B. 32
+  opus_alt: Op. 8
+  title_zh: 剪影（十二首）
+  title_original: Silhouetty
+  title_en: Silhouettes (12)
+  title_source: self-translated
+  title_source_note: 自译：Silhouetty 直译
+  year: 1872, rev. 1879
+  genre: Piano
+  movements: 12
+  version_count: 0
+  notes: 1879 年修订版 B.98《十二首剪影》；其中第 5 首源自 B.31《五月之夜》
+- id: DVO-B34
+  opus: B. 34
+  opus_alt: Op. 10
+  title_zh: 降E大调第三交响曲
+  title_original: Symfonie č. 3 Es dur
+  title_en: Symphony No. 3 in E-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1873, rev. 1887–89
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: E-flat major
+  notes: 无诙谐曲乐章，仅三乐章；1887–89 年修订
+- id: DVO-B37
+  opus: B. 37
+  opus_alt: Op. 9
+  title_zh: F小调第五弦乐四重奏
+  title_original: Smyčcový kvartet č. 5 f moll
+  title_en: String Quartet No. 5 in F minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1873'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F minor
+  notes: 慢乐章后改编为《浪漫曲》B.38
+- id: DVO-B38
+  opus: B. 38
+  opus_alt: Op. 11
+  title_zh: F小调浪漫曲
+  title_original: Romance f moll pro housle a klavír
+  title_en: Romance in F minor for Violin and Piano
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1873'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: F minor
+  notes: 另有管弦乐版 B.39（Op. 11）；IMSLP 与英文维基对两版先后说法不一，此处从英文维基
+- id: DVO-B40
+  opus: B. 40
+  opus_alt: Op. 12
+  title_zh: A小调第六弦乐四重奏
+  title_original: Smyčcový kvartet č. 6 a moll
+  title_en: String Quartet No. 6 in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1873'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+  notes: 原含《热情的行板》B.40a，后删去
+- id: DVO-B40a
+  opus: B. 40a
+  title_zh: F大调热情的行板
+  title_original: Andante appassionato f dur
+  title_en: Andante appassionato in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1873'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: F major
+  notes: 原为第六弦乐四重奏 B.40 的一个乐章
+- id: DVO-B41
+  opus: B. 41
+  opus_alt: Op. 13
+  title_zh: D小调第四交响曲
+  title_original: Symfonie č. 4 d moll
+  title_en: Symphony No. 4 in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1874, rev. 1887–88
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: D minor
+  notes: 1887–88 年修订
+- id: DVO-B44
+  opus: B. 44
+  opus_alt: Op. 14
+  title_zh: A小调交响诗
+  title_original: Symfonická báseň (Rapsodie) a moll
+  title_en: Symphonic Poem (Rhapsody) in A minor
+  title_source: self-translated
+  title_source_note: 自译：按体裁 + 调性直译
+  year: '1874'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: A minor
+  notes: 首版题为《狂想曲》
+- id: DVO-B45
+  opus: B. 45
+  opus_alt: Op. 16
+  title_zh: A小调第七弦乐四重奏
+  title_original: Smyčcový kvartet č. 7 a moll
+  title_en: String Quartet No. 7 in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1874'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: DVO-B46
+  opus: B. 46
+  opus_alt: Op. 17
+  title_zh: 固执的恋人
+  title_original: Tvrdé palice
+  title_en: The Stubborn Lovers
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1874'
+  genre: Opera
+  movements: 1
+  version_count: 0
+  notes: 一幕喜歌剧
+- id: DVO-B47
+  opus: B. 47
+  opus_alt: Op. 40
+  title_zh: B大调夜曲
+  title_original: Nokturno H dur pro smyčce
+  title_en: Nocturne in B major for Strings
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: B major
+  notes: 另有小提琴与钢琴版 B.48a、四手联弹版 B.48b
+- id: DVO-B49
+  opus: B. 49
+  opus_alt: Op. 77
+  title_zh: G大调第二弦乐五重奏
+  title_original: Smyčcový kvintet č. 2 G dur
+  title_en: String Quintet No. 2 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1875, rev. 1888
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G major
+  notes: 原作品号 Op. 18，后改为 Op. 77；1888 年修订
+- id: DVO-B50
+  opus: B. 50
+  opus_alt: Op. 20
+  title_zh: 摩拉维亚二重唱（第一集，四首）
+  title_original: Moravské dvojzpěvy
+  title_en: Moravian Duets, Series I (4)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+  notes: 摩拉维亚二重唱第一集
+- id: DVO-B51
+  opus: B. 51
+  opus_alt: Op. 21
+  title_zh: 降B大调第一钢琴三重奏
+  title_original: Klavírní trio č. 1 B dur
+  title_en: Piano Trio No. 1 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B-flat major
+- id: DVO-B52
+  opus: B. 52
+  opus_alt: Op. 22
+  title_zh: E大调弦乐小夜曲
+  title_original: Smyčcová serenáda E dur
+  title_en: Serenade for Strings in E major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Orchestral
+  movements: 5
+  version_count: 0
+  key: E major
+- id: DVO-B53
+  opus: B. 53
+  opus_alt: Op. 23
+  title_zh: D大调第一钢琴四重奏
+  title_original: Klavírní kvartet č. 1 D dur
+  title_en: Piano Quartet No. 1 in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: D major
+- id: DVO-B54
+  opus: B. 54
+  opus_alt: Op. 76
+  title_zh: F大调第五交响曲
+  title_original: Symfonie č. 5 F dur
+  title_en: Symphony No. 5 in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1875, rev. 1887
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: F major
+  notes: 原作品号 Op. 24，后改为 Op. 76；初版作第三交响曲；1887 年修订
+- id: DVO-B55
+  opus: B. 55
+  opus_alt: Op. 25
+  title_zh: 万达
+  title_original: Vanda
+  title_en: Vanda
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1875'
+  genre: Opera
+  movements: 5
+  version_count: 0
+  notes: 五幕悲剧歌剧；1879–80、1883、1900–01 年多次修订
+- id: DVO-B56
+  opus: B. 56
+  opus_alt: Op. 26
+  title_zh: G小调第二钢琴三重奏
+  title_original: Klavírní trio č. 2 g moll
+  title_en: Piano Trio No. 2 in G minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1876'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G minor
+- id: DVO-B57
+  opus: B. 57
+  opus_alt: Op. 80
+  title_zh: E大调第八弦乐四重奏
+  title_original: Smyčcový kvartet č. 8 E dur
+  title_en: String Quartet No. 8 in E major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1876, rev. 1888
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E major
+  notes: 原作品号 Op. 27，后改为 Op. 80；1888 年修订；另有四手联弹版 B.515
+- id: DVO-B58
+  opus: B. 58
+  opus_alt: Op. 28
+  title_zh: 两首小步舞曲
+  title_original: Dva menuety
+  title_en: 2 Minuets
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 小步舞曲
+  year: '1876'
+  genre: Piano
+  movements: 2
+  version_count: 0
+  notes: 另有管弦乐版传已遗失
+- id: DVO-B59
+  opus: B. 59
+  opus_alt: Op. 29
+  title_zh: 四首混声合唱曲
+  title_original: Čtyři sbory pro smíšené hlasy
+  title_en: 4 Choruses for Mixed Voices
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 混声合唱曲
+  year: '1876'
+  genre: Choral
+  movements: 4
+  version_count: 0
+- id: DVO-B60
+  opus: B. 60
+  opus_alt: Op. 32
+  title_zh: 摩拉维亚二重唱（第二集，五首）
+  title_original: Moravské dvojzpěvy
+  title_en: Moravian Duets, Series II (5)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1876'
+  genre: Vocal
+  movements: 5
+  version_count: 0
+  notes: 摩拉维亚二重唱第二集；其中第 2、3 首 1880 年改编女声合唱版 B.107
+- id: DVO-B61
+  opus: B. 61
+  opus_alt: Op. 3
+  title_zh: 晚歌（十二首）
+  title_original: Večerní písně
+  title_en: Evening Songs (12)
+  title_source: self-translated
+  title_source_note: 自译：Večerní písně 直译；译名待核对
+  year: 1876, rev. 1880–83
+  genre: Vocal
+  movements: 12
+  version_count: 0
+  notes: 共 12 首，分载于 Op. 3、Op. 9、Op. 31；B.61a/B.61b 为其中两组；其中第 2、3 首 1882 年改编声乐与管弦乐版 B.128
+- id: DVO-B62
+  opus: B. 62
+  opus_alt: Op. 32
+  title_zh: 摩拉维亚二重唱（第三集，九首）
+  title_original: Moravské dvojzpěvy
+  title_en: Moravian Duets, Series III (9)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1876'
+  genre: Vocal
+  movements: 9
+  version_count: 0
+  notes: 摩拉维亚二重唱第三集；其中第 1、5、9 首 1880 年改编女声合唱版 B.107
+- id: DVO-B63
+  opus: B. 63
+  opus_alt: Op. 33
+  title_zh: G小调钢琴协奏曲
+  title_original: Koncert pro klavír a orchestr g moll
+  title_en: Piano Concerto in G minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1876'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: G minor
+- id: DVO-B64
+  opus: B. 64
+  opus_alt: Op. 35
+  title_zh: D小调杜姆卡
+  title_original: Dumka d moll
+  title_en: Dumka in D minor
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 杜姆卡
+  year: '1876'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: D minor
+- id: DVO-B65
+  opus: B. 65
+  opus_alt: Op. 36
+  title_zh: 降A大调主题与变奏曲
+  title_original: Tema con variazioni
+  title_en: Theme and Variations in A-flat major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 主题与变奏曲
+  year: '1876'
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: A-flat major
+- id: DVO-B66
+  opus: B. 66
+  title_zh: 三首男声合唱歌曲
+  title_original: Sborové písně pro mužské hlasy
+  title_en: Choral Songs for Male Voices (3)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 男声合唱歌曲
+  year: '1877'
+  genre: Choral
+  movements: 3
+  version_count: 0
+- id: DVO-B67
+  opus: B. 67
+  opus_alt: Op. 37
+  title_zh: 机智的农民
+  title_original: Šelma sedlák
+  title_en: The Cunning Peasant
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1877'
+  genre: Opera
+  movements: 2
+  version_count: 0
+  notes: 二幕喜歌剧
+- id: DVO-B67a
+  opus: B. 67a
+  opus_alt: Op. 37/0
+  title_zh: 〈机智的农民〉序曲
+  title_original: Šelma sedlák, předehra k opeře A dur
+  title_en: Overture to The Cunning Peasant in A major
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 序曲
+  year: '1877'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: A major
+  notes: 歌剧《机智的农民》序曲
+- id: DVO-B68
+  opus: B. 68
+  opus_alt: Op. 19
+  title_zh: 圣母颂
+  title_original: Ave Maria
+  title_en: Ave Maria
+  title_source: self-translated
+  title_source_note: 自译：Ave Maria 通译
+  year: '1877'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 中音或男中音与管风琴
+- id: DVO-B69
+  opus: B. 69
+  opus_alt: Op. 38
+  title_zh: 摩拉维亚二重唱（第四集，四首）
+  title_original: Moravské dvojzpěvy
+  title_en: Moravian Duets, Series IV (4)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1877'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+  notes: 摩拉维亚二重唱第四集
+- id: DVO-B70
+  opus: B. 70
+  opus_alt: Op. 78
+  title_zh: 交响变奏曲
+  title_original: Symfonické variace
+  title_en: Symphonic Variations in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1877'
+  genre: Orchestral
+  movements: null
+  version_count: 0
+  key: C major
+  notes: 取材自 B.66 第 3 首《小提琴手》；主题与 27 段变奏
+- id: DVO-B71
+  opus: B. 71
+  opus_alt: Op. 58
+  title_zh: 圣母悼歌
+  title_original: Stabat Mater
+  title_en: Stabat Mater
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1876–77
+  genre: Choral
+  movements: 10
+  version_count: 0
+- id: DVO-B72
+  opus: B. 72
+  opus_alt: Op. 41
+  title_zh: 捷克民歌花束（四首）
+  title_original: Kytice z českých národních písní
+  title_en: Bouquet of Czech Folksongs (4)
+  title_source: self-translated
+  title_source_note: 自译：Kytice 直译；译名待核对
+  year: '1877'
+  genre: Choral
+  movements: 4
+  version_count: 0
+  notes: 男声合唱
+- id: DVO-B73
+  opus: B. 73
+  title_zh: 捷克人之歌
+  title_original: Píseň Čecha
+  title_en: Song of a Czech
+  title_source: self-translated
+  title_source_note: 自译：Píseň Čecha 直译；译名待核对
+  year: '1877'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 男声合唱
+- id: DVO-B74
+  opus: B. 74
+  opus_alt: Op. 41
+  title_zh: 苏格兰舞曲
+  title_original: Skotské tance
+  title_en: Scottish Dances in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1877'
+  genre: Piano
+  version_count: 0
+  key: D minor
+- id: DVO-B75
+  opus: B. 75
+  opus_alt: Op. 34
+  title_zh: D小调第九弦乐四重奏
+  title_original: Smyčcový kvartet č. 9 d moll
+  title_en: String Quartet No. 9 in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1877, rev. 1879
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: D minor
+  notes: 1879 年修订；题献勃拉姆斯
+- id: DVO-B76
+  opus: B. 76
+  opus_alt: Op. 43
+  title_zh: 斯拉夫民歌花束选曲（三首）
+  title_original: Z kytice národních písní slovanských
+  title_en: From a Bouquet of Slavonic Folksongs (3)
+  title_source: self-translated
+  title_source_note: 自译：按原标题直译；译名待核对
+  year: 1877–78
+  genre: Choral
+  movements: 3
+  version_count: 0
+  notes: 男声合唱与钢琴
+- id: DVO-B77
+  opus: B. 77
+  opus_alt: Op. 44
+  title_zh: D小调管乐小夜曲
+  title_original: Serenáda pro dechové nástroje d moll
+  title_en: Serenade for Wind Instruments in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1878'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: D minor
+- id: DVO-B79
+  opus: B. 79
+  opus_alt: Op. 47
+  title_zh: 小曲（五首）
+  title_original: Maličkosti
+  title_en: Bagatelles in G minor (5)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1878'
+  genre: Chamber
+  movements: 5
+  version_count: 0
+  key: G minor
+  notes: 两支小提琴、大提琴与风琴或钢琴
+- id: DVO-B80
+  opus: B. 80
+  opus_alt: Op. 48
+  title_zh: A大调弦乐六重奏
+  title_original: Smyčcový sextet A dur
+  title_en: String Sextet in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1878'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A major
+- id: DVO-B81
+  opus: B. 81
+  opus_alt: Op. 24
+  title_zh: 随想曲
+  title_original: Capriccio pro housle a klavír
+  title_en: Capriccio for Violin and Piano
+  title_source: self-translated
+  title_source_note: 自译：Capriccio 直译
+  year: '1878'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  notes: 遗稿，由京特尔·拉斐尔补完并编辑，身后出版
+- id: DVO-B82
+  opus: B. 82
+  opus_alt: Op. 19
+  title_zh: 圣三一节赞美诗
+  title_original: Hymnus k Nejsvětější Trojici
+  title_en: Hymnus ad laudes in festo Sanctae Trinitatis
+  title_source: self-translated
+  title_source_note: 自译：按拉丁标题直译；译名待核对
+  year: '1878'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 约瑟夫·苏克修订版题为《圣三一节赞美诗》
+- id: DVO-B83
+  opus: B. 83
+  opus_alt: Op. 46
+  title_zh: 斯拉夫舞曲（第一集，八首）
+  title_original: Slovanské tance 1. řada
+  title_en: Slavonic Dances, Series I (8)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1878'
+  genre: Orchestral
+  movements: 8
+  version_count: 0
+  notes: 原为四手联弹版 B.78，1878 年本人配器；第 2 首另有小提琴与钢琴改编 B.170，第 3、8 首另有大提琴与钢琴改编 B.172（均为 1891 年本人改编）
+- id: DVO-B84
+  opus: B. 84
+  opus_alt: Op. 50
+  title_zh: 三首现代希腊歌曲
+  title_original: Tři novořecké básně
+  title_en: 3 Modern Greek Songs
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 现代希腊歌曲；译名待核对
+  year: '1878'
+  genre: Vocal
+  movements: 3
+  version_count: 0
+  notes: 管弦乐版 B.84a 已遗失；英文维基编作 B.84b
+- id: DVO-B85
+  opus: B. 85
+  opus_alt: Op. 42
+  title_zh: 两首弗里安特舞曲
+  title_original: Dva furianty
+  title_en: 2 Furiants
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 弗里安特舞曲
+  year: '1878'
+  genre: Piano
+  movements: 2
+  version_count: 0
+- id: DVO-B86
+  opus: B. 86
+  opus_alt: Op. 45
+  title_zh: 三首斯拉夫狂想曲
+  title_original: Slovanské rapsodie
+  title_en: 3 Slavonic Rhapsodies
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 斯拉夫狂想曲
+  year: '1878'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  notes: 另有四手联弹版 B.506
+- id: DVO-B87
+  opus: B. 87
+  opus_alt: Op. 27
+  title_zh: 五首男声合唱曲
+  title_original: Pět sborů pro mužské hlasy
+  title_en: 5 Choruses for Male Voices
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 男声合唱曲
+  year: '1878'
+  genre: Choral
+  movements: 5
+  version_count: 0
+  notes: 立陶宛民歌译词
+- id: DVO-B88
+  opus: B. 88
+  title_zh: 节日进行曲
+  title_original: Slavnostní pochod
+  title_en: Festival March in C major
+  title_source: self-translated
+  title_source_note: 自译：Slavnostní pochod 直译
+  year: '1879'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: C major
+  notes: 作品号未定（英文维基标 Op. 54A，IMSLP 未列）
+- id: DVO-B89
+  opus: B. 89
+  opus_alt: Op. 49
+  title_zh: E小调玛祖卡
+  title_original: Mazurek pro housle a klavír
+  title_en: Mazurka in E minor for Violin and Piano
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 玛祖卡
+  year: '1879'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: E minor
+  notes: 另有管弦乐版 B.90（Op. 49）
+- id: DVO-B91
+  opus: B. 91
+  opus_alt: Op. 79
+  title_zh: 诗篇第149篇
+  title_original: Žalm č. 149
+  title_en: Psalm 149
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1879'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 1887 年混声合唱改编版 B.154
+- id: DVO-B92
+  opus: B. 92
+  opus_alt: Op. 51
+  title_zh: 降E大调第十弦乐四重奏《斯拉夫》
+  title_original: Smyčcový kvartet č. 10 Es dur „Slovanský“
+  title_en: String Quartet No. 10 in E-flat major, 'Slavonic'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1878–79
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E-flat major
+  notes: 又名《斯拉夫》四重奏
+- id: DVO-B93
+  opus: B. 93
+  opus_alt: Op. 39
+  title_zh: D大调捷克组曲
+  title_original: Česká suita D dur
+  title_en: Czech Suite in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1879'
+  genre: Orchestral
+  movements: 5
+  version_count: 0
+  key: D major
+- id: DVO-B94
+  opus: B. 94
+  title_zh: A大调波洛奈兹舞曲
+  title_original: Polonéza A dur pro violoncello a klavír
+  title_en: Polonaise in A major for Cello and Piano
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 波洛奈兹舞曲
+  year: '1879'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: A major
+- id: DVO-B95a
+  opus: B. 95a
+  opus_alt: Op. 19
+  title_zh: 海星圣母颂
+  title_original: Ave maris stella
+  title_en: Ave maris stella
+  title_source: self-translated
+  title_source_note: 自译：Ave maris stella 直译；译名待核对
+  year: '1879'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: DVO-B95b
+  opus: B. 95b
+  opus_alt: Op. 19
+  title_zh: 至圣童贞圣母颂
+  title_original: O sanctissima dulcis virgo Maria!
+  title_en: O sanctissima dulcis virgo Maria!
+  title_source: self-translated
+  title_source_note: 自译：按拉丁标题直译；译名待核对
+  year: '1879'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 1890 年女高音、中音与管风琴改编版 B.95b bis
+- id: DVO-B97
+  opus: B. 97
+  opus_alt: Op. 25
+  title_zh: 〈万达〉音乐会序曲
+  title_original: Vanda, koncertní ouvertura g moll
+  title_en: Vanda, Concert Overture in G minor
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 音乐会序曲
+  year: '1879'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: 歌剧《万达》音乐会序曲
+- id: DVO-B99
+  opus: B. 99
+  title_zh: 布拉格圆舞曲
+  title_original: Pražské valčíky
+  title_en: Prague Waltzes in D major
+  title_source: self-translated
+  title_source_note: 自译：Pražské valčíky 直译
+  year: '1879'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: D major
+  notes: 另有钢琴版 B.508
+- id: DVO-B100
+  opus: B. 100
+  title_zh: 降E大调波洛奈兹舞曲
+  title_original: Polonéza Es dur
+  title_en: Polonaise in E-flat major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 波洛奈兹舞曲
+  year: '1879'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: E-flat major
+- id: DVO-B101
+  opus: B. 101
+  opus_alt: Op. 54
+  title_zh: 八首圆舞曲
+  title_original: Osm valčíků
+  title_en: 8 Waltzes
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 圆舞曲
+  year: 1879–80
+  genre: Piano
+  movements: 8
+  version_count: 0
+  notes: 第 1、4 首弦乐四重奏改编版 B.105（1880）；管弦乐版为布格豪瑟配器
+- id: DVO-B103
+  opus: B. 103
+  opus_alt: Op. 56
+  title_zh: 四首田园曲
+  title_original: Čtyři eklogy
+  title_en: 4 Eclogues
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 田园曲
+  year: '1880'
+  genre: Piano
+  movements: 4
+  version_count: 0
+  notes: 第 1 首曾以 Op. 56 第 4 首与玛祖卡合刊
+- id: DVO-B104
+  opus: B. 104
+  opus_alt: Op. 55
+  title_zh: 吉普赛之歌（七首）
+  title_original: Cigánské melodie
+  title_en: Gypsy Songs (7)
+  title_source: authoritative
+  title_source_note: Apple Music 古典乐所载译名《吉普赛之歌》
+  year: '1880'
+  genre: Vocal
+  movements: 7
+  version_count: 0
+  notes: 其中第 4 首《我母亲教我的歌》最著名
+- id: DVO-B106
+  opus: B. 106
+  opus_alt: Op. 57
+  title_zh: F大调小提琴奏鸣曲
+  title_original: Sonata F dur pro housle a klavír
+  title_en: Sonata in F major for Violin and Piano
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1880'
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: F major
+- id: DVO-B108
+  opus: B. 108
+  opus_alt: Op. 53
+  title_zh: A小调小提琴协奏曲
+  title_original: Koncert pro housle a orchestr a moll
+  title_en: Violin Concerto in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1880, rev. 1882
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: A minor
+  notes: 初版 B.96（1879），1880 年定稿，1882 年修订
+- id: DVO-B109
+  opus: B. 109
+  title_zh: 四首纪念册页
+  title_original: Čtyři lístky do památníku
+  title_en: 4 Album Leaves
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 纪念册页
+  year: '1880'
+  genre: Piano
+  movements: 4
+  version_count: 0
+- id: DVO-B110
+  opus: B. 110
+  opus_alt: Op. 52
+  title_zh: 六首钢琴小品
+  title_original: Šest klavírních skladeb
+  title_en: 6 Piano Pieces
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 钢琴小品
+  year: '1880'
+  genre: Piano
+  movements: 6
+  version_count: 0
+  notes: 另有四手联弹版 B.513
+- id: DVO-B111
+  opus: B. 111
+  opus_alt: Op. 56
+  title_zh: 六首玛祖卡
+  title_original: Šest mazurek
+  title_en: 6 Mazurkas
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 玛祖卡
+  year: '1880'
+  genre: Piano
+  movements: 6
+  version_count: 0
+  notes: 第 4 首出版时被删，以田园曲 B.103 第 1 首替代
+- id: DVO-B112
+  opus: B. 112
+  opus_alt: Op. 60
+  title_zh: D大调第六交响曲
+  title_original: Symfonie č. 6 D dur
+  title_en: Symphony No. 6 in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1880'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: D major
+  notes: 初版作第一交响曲，Op. 58
+- id: DVO-B113
+  opus: B. 113
+  title_zh: 儿童歌曲
+  title_original: Dětská píseň
+  title_en: Children's Song
+  title_source: self-translated
+  title_source_note: 自译：Dětská píseň 直译
+  year: '1880'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 二声部无伴奏
+- id: DVO-B114
+  opus: B. 114
+  opus_alt: Op. 53
+  title_zh: 布拉格学生波尔卡
+  title_original: Polka pro orchestr „Pražským akademikům“
+  title_en: Polka 'For Prague Students' in B-flat major
+  title_source: self-translated
+  title_source_note: 自译：按题献 + 波尔卡
+  year: '1880'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: B-flat major
+  notes: 为布拉格学生而作
+- id: DVO-B116
+  opus: B. 116
+  title_zh: A大调中板
+  title_original: Moderato A dur
+  title_en: Moderato in A major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 中板
+  year: '1881'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: A major
+- id: DVO-B117
+  opus: B. 117
+  opus_alt: Op. 59
+  title_zh: 传奇（十首）
+  title_original: Legendy
+  title_en: Legends (10)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1880–81
+  genre: Piano
+  movements: 10
+  version_count: 0
+  notes: 原为四手联弹版，1881 年本人配器为管弦乐版 B.122
+- id: DVO-B118
+  opus: B. 118
+  title_zh: 在我们的屋顶上
+  title_original: Na tej našej střeše ...
+  title_en: There on Our Roof ...
+  title_source: self-translated
+  title_source_note: 自译：按歌词首句直译；译名待核对
+  year: '1881'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 女高音、中音与钢琴二重唱
+- id: DVO-B119
+  opus: B. 119
+  opus_alt: Op. 53
+  title_zh: E大调加洛普舞曲
+  title_original: Kvapík E dur
+  title_en: Gallop in E major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 加洛普舞曲
+  year: '1881'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: E major
+  notes: 管弦乐版存疑（IMSLP 作品总表标注遗失），钢琴版存世并有录音（ArcoDiva UP0240）；此处从英文维基与录音证据收录
+- id: DVO-B120
+  opus: B. 120
+  title_zh: F大调四重奏乐章
+  title_original: Kvartetní věta F dur
+  title_en: Quartet Movement in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1881'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: F major
+- id: DVO-B121
+  opus: B. 121
+  opus_alt: Op. 61
+  title_zh: C大调第十一弦乐四重奏
+  title_original: Smyčcový kvartet č. 11 C dur
+  title_en: String Quartet No. 11 in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1881'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C major
+- id: DVO-B125
+  opus: B. 125
+  opus_alt: Op. 62
+  title_zh: 〈约瑟夫·卡耶坦·泰尔〉配乐
+  title_original: Josef Kajetán Tyl
+  title_en: Josef Kajetán Tyl (Incidental Music)
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 配乐；译名待核对
+  year: 1881–82
+  genre: Orchestral
+  version_count: 0
+  notes: 为尚贝尔克戏剧所作配乐；序曲《我的家》B.125a 另行演出
+- id: DVO-B125a
+  opus: B. 125a
+  opus_alt: Op. 62
+  title_zh: 我的家
+  title_original: Domov můj
+  title_en: My Home in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1881'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: C major
+  notes: 戏剧《约瑟夫·卡耶坦·泰尔》序曲，又名《我的家》
+- id: DVO-B126
+  opus: B. 126
+  opus_alt: Op. 63
+  title_zh: 在自然的王国里（五首合唱曲）
+  title_original: V přírodě
+  title_en: In Nature's Realm (5 Choruses)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1881–82
+  genre: Choral
+  movements: 5
+  version_count: 0
+  notes: 与 1891 年同名音乐会序曲 B.168 为不同作品
+- id: DVO-B127
+  opus: B. 127
+  opus_alt: Op. 64
+  title_zh: 德米特里
+  title_original: Dimitrij
+  title_en: Dimitrij
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1881–82
+  genre: Opera
+  movements: 4
+  version_count: 0
+  notes: 四幕历史悲剧歌剧，第一版；第二版 B.186（1894）；1882、1883、1885 年多次修订
+- id: DVO-B127a
+  opus: B. 127a
+  opus_alt: Op. 64
+  title_zh: 〈德米特里〉序曲
+  title_original: Dimitrij, předehra k opeře es moll
+  title_en: Overture to Dimitrij in E-flat minor
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 序曲
+  year: '1882'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: E-flat minor
+  notes: 歌剧《德米特里》序曲
+- id: DVO-B128bis
+  opus: B. 128bis
+  opus_alt: Op. 3
+  title_zh: 问题
+  title_original: Otázka
+  title_en: Question in G minor
+  title_source: self-translated
+  title_source_note: 自译：Otázka 直译；译名待核对
+  year: '1882'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: IMSLP 编作 B.128a
+- id: DVO-B129
+  opus: B. 129
+  title_zh: D小调即兴曲
+  title_original: Impromptu d moll
+  title_en: Impromptu in D minor
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 即兴曲
+  year: '1883'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: D minor
+- id: DVO-B130
+  opus: B. 130
+  opus_alt: Op. 65
+  title_zh: F小调第三钢琴三重奏
+  title_original: Klavírní trio č. 3 f moll
+  title_en: Piano Trio No. 3 in F minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1883'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F minor
+- id: DVO-B131
+  opus: B. 131
+  opus_alt: Op. 66
+  title_zh: 谐谑随想曲
+  title_original: Scherzo capriccioso
+  title_en: Scherzo capriccioso in D-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1883'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: D-flat major
+- id: DVO-B132
+  opus: B. 132
+  opus_alt: Op. 67
+  title_zh: 胡斯序曲
+  title_original: Husitská
+  title_en: Hussite Overture in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1883'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: C minor
+  notes: 另有四手联弹版 B.511
+- id: DVO-B133
+  opus: B. 133
+  opus_alt: Op. 68
+  title_zh: 来自波希米亚森林（六首）
+  title_original: Ze Šumavy
+  title_en: From the Bohemian Forest (6)
+  title_source: self-translated
+  title_source_note: 自译：Ze Šumavy 直译；译名待核对
+  year: 1883–84
+  genre: Piano
+  movements: 6
+  version_count: 0
+  notes: 四手联弹；第 5 首《寂静的森林》另有大提琴与钢琴版 B.173（1891）及管弦乐版 B.182（1893）
+- id: DVO-B135
+  opus: B. 135
+  opus_alt: Op. 69
+  title_zh: 幽灵的新娘
+  title_original: Svatební košile
+  title_en: The Spectre's Bride
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1884'
+  genre: Choral
+  movements: 18
+  version_count: 0
+  notes: 又名《幽灵的新娘》，取材自爱尔本叙事诗
+- id: DVO-B136
+  opus: B. 136
+  opus_alt: Op. 12
+  title_zh: C小调杜姆卡
+  title_original: Dumka c moll
+  title_en: Dumka in C minor
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 杜姆卡
+  year: '1884'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: C minor
+- id: DVO-B137
+  opus: B. 137
+  opus_alt: Op. 12
+  title_zh: G小调弗里安特舞曲
+  title_original: Furiant g moll
+  title_en: Furiant in G minor
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 弗里安特舞曲
+  year: '1879'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: IMSLP 作 1879 年，英文维基作 1884 年
+- id: DVO-B138
+  opus: B. 138
+  title_zh: 升F大调幽默曲
+  title_original: Humoreska Fis dur
+  title_en: Humoresque in F-sharp major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 幽默曲
+  year: '1884'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: F-sharp major
+  notes: 英文维基作 1884–92 年，IMSLP 作 1884 年
+- id: DVO-B139
+  opus: B. 139
+  opus_alt: Op. 15
+  title_zh: D小调叙事曲
+  title_original: Balada d moll pro housle a klavír
+  title_en: Ballade in D minor for Violin and Piano
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1884'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: D minor
+  notes: 原为多首叙事曲，现仅第 1 首存世
+- id: DVO-B141
+  opus: B. 141
+  opus_alt: Op. 70
+  title_zh: D小调第七交响曲
+  title_original: Symfonie č. 7 d moll
+  title_en: Symphony No. 7 in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1884–85
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: D minor
+  notes: 初版作第二交响曲
+- id: DVO-B142
+  opus: B. 142
+  title_zh: 两首捷克民歌
+  title_original: Dvě písně
+  title_en: 2 Czech Folk Poems
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 捷克民歌
+  year: '1885'
+  genre: Vocal
+  movements: 2
+  version_count: 0
+- id: DVO-B143
+  opus: B. 143
+  opus_alt: Op. 28
+  title_zh: 捷克农民颂歌
+  title_original: Hymna českého rolnictva
+  title_en: Hymn of the Czech Peasants
+  title_source: self-translated
+  title_source_note: 自译：Hymna 直译；译名待核对
+  year: '1885'
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: DVO-B144
+  opus: B. 144
+  opus_alt: Op. 71
+  title_zh: 圣卢德米拉
+  title_original: Svatá Ludmila
+  title_en: Saint Ludmila
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1885–86
+  genre: Choral
+  movements: 3
+  version_count: 0
+  notes: 三部分，共 45 曲；1901 年改编为歌剧版 B.205
+- id: DVO-B146
+  opus: B. 146
+  opus_alt: Op. 73
+  title_zh: 民间音调（四首歌曲）
+  title_original: V národním tónu
+  title_en: In Folk Tone (4 Songs)
+  title_source: self-translated
+  title_source_note: 自译：V národním tónu 直译；译名待核对
+  year: '1886'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: DVO-B147
+  opus: B. 147
+  opus_alt: Op. 72
+  title_zh: 斯拉夫舞曲（第二集，八首）
+  title_original: Slovanské tance 2. řada
+  title_en: Slavonic Dances, Series II (8)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1886–87
+  genre: Orchestral
+  movements: 8
+  version_count: 0
+  notes: 原为四手联弹版 B.145，1886–87 年本人配器
+- id: DVO-B148
+  opus: B. 148
+  opus_alt: Op. 74
+  title_zh: C大调三重奏
+  title_original: Terceto C dur
+  title_en: Terzetto in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1887'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C major
+- id: DVO-B149
+  opus: B. 149
+  opus_alt: Op. 75
+  title_zh: 小品集（四首）
+  title_original: Drobnosti
+  title_en: Miniatures in G minor (4)
+  title_source: self-translated
+  title_source_note: 自译：Drobnosti（小东西）直译；译名待核对
+  year: '1887'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G minor
+  notes: 另有小提琴与钢琴版《浪漫小品》B.150（Op. 75，1887 年本人改编）
+- id: DVO-B153
+  opus: B. 153
+  opus_alt: Op. 86
+  title_zh: D大调弥撒
+  title_original: Mše D dur
+  title_en: Mass in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1887'
+  genre: Choral
+  movements: 6
+  version_count: 0
+  key: D major
+  notes: 1892 年管弦乐版 B.175（Op. 86）
+- id: DVO-B155
+  opus: B. 155
+  opus_alt: Op. 81
+  title_zh: A大调第二钢琴五重奏
+  title_original: Klavírní kvintet č. 2 A dur
+  title_en: Piano Quintet No. 2 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1887'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A major
+- id: DVO-B156
+  opus: B. 156
+  title_zh: 两颗小珍珠
+  title_original: Dvě perličky
+  title_en: 2 Little Pearls
+  title_source: self-translated
+  title_source_note: 自译：Perličky 直译；译名待核对
+  year: '1887'
+  genre: Piano
+  movements: 2
+  version_count: 0
+- id: DVO-B157
+  opus: B. 157
+  opus_alt: Op. 82
+  title_zh: 四首歌曲
+  title_original: Vier Lieder
+  title_en: 4 Songs on Poems by O. Malybrok-Stieler
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1887–88
+  genre: Vocal
+  movements: 4
+  version_count: 0
+  notes: 德语歌词
+- id: DVO-B158
+  opus: B. 158
+  title_zh: 降E大调纪念册页
+  title_original: Lístek do památníku
+  title_en: Album Leaf in E-flat major
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 纪念册页
+  year: '1888'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: E-flat major
+  notes: IMSLP 作品总表作 E 大调，此处从英文维基与 Presto 采用降 E 大调
+- id: DVO-B159
+  opus: B. 159
+  opus_alt: Op. 84
+  title_zh: 雅各宾
+  title_original: Jakobín
+  title_en: The Jacobin
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1887–88
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 三幕喜歌剧；1897 年修订第三幕 B.200
+- id: DVO-B161
+  opus: B. 161
+  opus_alt: Op. 85
+  title_zh: 诗意音画（十三首）
+  title_original: Poetické nálady
+  title_en: Poetic Tone Pictures (13)
+  title_source: self-translated
+  title_source_note: 自译：Poetické nálady 直译；译名待核对
+  year: '1889'
+  genre: Piano
+  movements: 13
+  version_count: 0
+- id: DVO-B162
+  opus: B. 162
+  opus_alt: Op. 87
+  title_zh: 降E大调第二钢琴四重奏
+  title_original: Klavírní kvartet č. 2 Es dur
+  title_en: Piano Quartet No. 2 in E-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1889'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E-flat major
+- id: DVO-B163
+  opus: B. 163
+  opus_alt: Op. 88
+  title_zh: G大调第八交响曲《英吉利》
+  title_original: Symfonie č. 8 G dur
+  title_en: Symphony No. 8 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1889'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: G major
+  notes: 初版作第四交响曲
+- id: DVO-B164
+  opus: B. 164
+  title_zh: G小调加沃特舞曲
+  title_original: Gavotte
+  title_en: Gavotte in G minor
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 加沃特舞曲
+  year: '1890'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: 三支小提琴
+- id: DVO-B165
+  opus: B. 165
+  opus_alt: Op. 89
+  title_zh: 安魂曲
+  title_original: Requiem
+  title_en: Requiem
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1890'
+  genre: Choral
+  movements: 13
+  version_count: 0
+- id: DVO-B166
+  opus: B. 166
+  opus_alt: Op. 90
+  title_zh: E小调第四钢琴三重奏《杜姆卡》
+  title_original: Klavírní trio č. 4 e moll „Dumky“
+  title_en: Piano Trio No. 4 in E minor, 'Dumky'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1890–91
+  genre: Chamber
+  movements: 6
+  version_count: 0
+  key: E minor
+  notes: 六首杜姆卡
+- id: DVO-B167
+  opus: B. 167
+  title_zh: 号角曲
+  title_original: Fanfáry
+  title_en: Fanfares in C major
+  title_source: self-translated
+  title_source_note: 自译：Fanfáry 直译；译名待核对
+  year: '1891'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: C major
+  notes: 四支小号与定音鼓
+- id: DVO-B168
+  opus: B. 168
+  opus_alt: Op. 91
+  title_zh: 在自然的王国里（音乐会序曲）
+  title_original: V přírodě F dur, koncertní ouvertura
+  title_en: In Nature's Realm in F major (Concert Overture)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1891'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: F major
+  notes: 与 1881–82 年同名合唱曲 B.126 为不同作品
+- id: DVO-B169
+  opus: B. 169
+  opus_alt: Op. 92
+  title_zh: 狂欢节序曲
+  title_original: Karneval A dur, koncertní ouvertura
+  title_en: Carnival in A major (Concert Overture)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1891'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: A major
+- id: DVO-B171
+  opus: B. 171
+  opus_alt: Op. 94
+  title_zh: G小调回旋曲
+  title_original: Rondo g moll pro violoncello a klavír
+  title_en: Rondo in G minor for Cello and Piano
+  title_source: self-translated
+  title_source_note: 自译：按调性 + 回旋曲
+  year: '1891'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: 另有管弦乐版 B.181（1893 年本人配器）
+- id: DVO-B174
+  opus: B. 174
+  opus_alt: Op. 93
+  title_zh: 奥赛罗序曲
+  title_original: Othello fis moll, koncertní ouvertura
+  title_en: Othello in F-sharp minor (Concert Overture)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1892'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: F-sharp minor
+- id: DVO-B176
+  opus: B. 176
+  opus_alt: Op. 103
+  title_zh: 感恩赞
+  title_original: Te Deum
+  title_en: Te Deum
+  title_source: self-translated
+  title_source_note: 自译：Te Deum 通译；译名待核对
+  year: '1892'
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: DVO-B177
+  opus: B. 177
+  opus_alt: Op. 102
+  title_zh: 美国国旗颂
+  title_original: Americký prapor
+  title_en: The American Flag
+  title_source: self-translated
+  title_source_note: 自译：Americký prapor 直译；译名待核对
+  year: 1892–93
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: DVO-B178
+  opus: B. 178
+  opus_alt: Op. 95
+  title_zh: E小调第九交响曲《自新世界》
+  title_original: Symfonie č. 9 e moll „Z nového světa“
+  title_en: Symphony No. 9 in E minor, 'From the New World'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1893'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: E minor
+  notes: 初版作第五交响曲
+- id: DVO-B179
+  opus: B. 179
+  opus_alt: Op. 96
+  title_zh: F大调第十二弦乐四重奏《美国》
+  title_original: Smyčcový kvartet č. 12 F dur „Americký“
+  title_en: String Quartet No. 12 in F major, 'American'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1893'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F major
+- id: DVO-B180
+  opus: B. 180
+  opus_alt: Op. 97
+  title_zh: 降E大调第三弦乐五重奏《美国》
+  title_original: Smyčcový kvintet č. 3 Es dur „Americký“
+  title_en: String Quintet No. 3 in E-flat major, 'American'
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1893'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E-flat major
+- id: DVO-B183
+  opus: B. 183
+  opus_alt: Op. 100
+  title_zh: G大调小奏鸣曲
+  title_original: Sonatina G dur pro housle a klavír
+  title_en: Sonatina in G major for Violin and Piano
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1893'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G major
+- id: DVO-B184
+  opus: B. 184
+  opus_alt: Op. 98
+  title_zh: A大调组曲《美国》（五首）
+  title_original: Suita A dur
+  title_en: Suite in A major, 'American' (5)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1894'
+  genre: Piano
+  movements: 5
+  version_count: 0
+  key: A major
+  notes: 原为钢琴独奏版，1895 年本人配器为管弦乐版 B.190（Op. 98b）
+- id: DVO-B185
+  opus: B. 185
+  opus_alt: Op. 99
+  title_zh: 圣经之歌（十首）
+  title_original: Biblické písně
+  title_en: Biblical Songs (10)
+  title_source: self-translated
+  title_source_note: 自译：Biblické písně 直译；译名待核对
+  year: '1894'
+  genre: Vocal
+  movements: 10
+  version_count: 0
+  notes: 第 1–5 首管弦乐版 B.189（1895）
+- id: DVO-B187
+  opus: B. 187
+  opus_alt: Op. 101
+  title_zh: 幽默曲（八首）
+  title_original: Humoresky
+  title_en: Humoresques (8)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名；Apple Music 古典乐所载译名亦作《幽默曲》
+  year: '1894'
+  genre: Piano
+  movements: 8
+  version_count: 0
+- id: DVO-B188
+  opus: B. 188
+  title_zh: 两首钢琴小品
+  title_original: Dvě klavírní skladby
+  title_en: 2 Piano Pieces
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 钢琴小品
+  year: '1894'
+  genre: Piano
+  movements: 2
+  version_count: 0
+  key: G major
+  notes: 摇篮曲与随想曲各一首
+- id: DVO-B191
+  opus: B. 191
+  opus_alt: Op. 104
+  title_zh: B小调大提琴协奏曲
+  title_original: Koncert pro violoncello a orchestr h moll
+  title_en: Cello Concerto in B minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1894–95
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: B minor
+  notes: 另有大提琴与钢琴版 B.522
+- id: DVO-B192
+  opus: B. 192
+  opus_alt: Op. 106
+  title_zh: G大调第十三弦乐四重奏
+  title_original: Smyčcový kvartet č. 13 G dur
+  title_en: String Quartet No. 13 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1895'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G major
+- id: DVO-B193
+  opus: B. 193
+  opus_alt: Op. 105
+  title_zh: 降A大调第十四弦乐四重奏
+  title_original: Smyčcový kvartet č. 14 As dur
+  title_en: String Quartet No. 14 in A-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1895'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A-flat major
+- id: DVO-B194
+  opus: B. 194
+  title_zh: 摇篮曲
+  title_original: Ukolébavka
+  title_en: Lullaby
+  title_source: self-translated
+  title_source_note: 自译：Ukolébavka 直译
+  year: '1895'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+- id: DVO-B195
+  opus: B. 195
+  opus_alt: Op. 107
+  title_zh: 水妖
+  title_original: Vodník
+  title_en: The Water Goblin
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1896'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 交响诗，取材自爱尔本叙事诗
+- id: DVO-B196
+  opus: B. 196
+  opus_alt: Op. 108
+  title_zh: 正午女巫
+  title_original: Polednice
+  title_en: The Noon Witch
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1896'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 交响诗，取材自爱尔本叙事诗
+- id: DVO-B197
+  opus: B. 197
+  opus_alt: Op. 109
+  title_zh: 金纺车
+  title_original: Zlatý kolovrat
+  title_en: The Golden Spinning Wheel
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1896'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 交响诗，取材自爱尔本叙事诗
+- id: DVO-B198
+  opus: B. 198
+  opus_alt: Op. 110
+  title_zh: 野鸽
+  title_original: Holoubek
+  title_en: The Wild Dove
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1896'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 交响诗，取材自爱尔本叙事诗
+- id: DVO-B199
+  opus: B. 199
+  opus_alt: Op. 111
+  title_zh: 英雄之歌
+  title_original: Píseň bohatýrská
+  title_en: A Hero's Song
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1897'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 交响诗
+- id: DVO-B201
+  opus: B. 201
+  opus_alt: Op. 112
+  title_zh: 魔鬼与凯特
+  title_original: Čert a Káča
+  title_en: The Devil and Kate
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1898–99
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 三幕喜歌剧（童话）
+- id: DVO-B201a
+  opus: B. 201a
+  opus_alt: Op. 112
+  title_zh: 〈魔鬼与凯特〉序曲
+  title_original: Čert a Káča, předehra k opeře
+  title_en: Overture to The Devil and Kate
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 序曲
+  year: '1899'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 歌剧《魔鬼与凯特》序曲
+- id: DVO-B202
+  opus: B. 202
+  opus_alt: Op. 113
+  title_zh: 节日之歌
+  title_original: Slavnostní zpěv
+  title_en: Festival Song
+  title_source: self-translated
+  title_source_note: 自译：Slavnostní zpěv 直译
+  year: '1900'
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: DVO-B203
+  opus: B. 203
+  opus_alt: Op. 114
+  title_zh: 水仙女
+  title_original: Rusalka
+  title_en: Rusalka
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名；又译《露莎卡》
+  year: '1900'
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 三幕抒情童话歌剧；又译《露莎卡》
+- id: DVO-B203a
+  opus: B. 203a
+  opus_alt: Op. 114
+  title_zh: 〈水仙女〉序曲
+  title_original: Rusalka, předehra k opeře
+  title_en: Overture to Rusalka
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 序曲
+  year: '1900'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 歌剧《水仙女》序曲
+- id: DVO-B204
+  opus: B. 204
+  title_zh: 莱谢廷铁匠之歌
+  title_original: Zpěv z Lešetínského kováře
+  title_en: Song of the Smith of Lešetín
+  title_source: self-translated
+  title_source_note: 自译：按标题直译；译名待核对
+  year: '1901'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  notes: 德沃夏克去世后由约瑟夫·苏克补完
+- id: DVO-B205
+  opus: B. 205
+  opus_alt: Op. 71
+  title_zh: 圣卢德米拉（歌剧版）
+  title_original: Svatá Ludmila
+  title_en: Saint Ludmila (Opera Version)
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: '1901'
+  genre: Opera
+  movements: 3
+  version_count: 0
+  notes: 清唱剧 B.144 的 1901 年歌剧改编版（第二版），三幕圣歌剧
+- id: DVO-B206
+  opus: B. 206
+  opus_alt: Op. 115
+  title_zh: 阿尔米达
+  title_original: Armida
+  title_en: Armida
+  title_source: authoritative
+  title_source_note: 中文维基百科《德沃夏克作品列表》所载通行译名
+  year: 1902–03
+  genre: Opera
+  movements: 4
+  version_count: 0
+  notes: 四幕悲剧歌剧
+- id: DVO-B206a
+  opus: B. 206a
+  opus_alt: Op. 115
+  title_zh: 〈阿尔米达〉序曲
+  title_original: Armida, předehra k opeře
+  title_en: Overture to Armida
+  title_source: self-translated
+  title_source_note: 自译：按剧名 + 序曲
+  year: '1903'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  notes: 歌剧《阿尔米达》序曲

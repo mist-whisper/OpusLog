@@ -4,6 +4,9 @@ title_zh: 两首经文歌
 title_original: Motets (2)
 work_id: BRA-Op29
 catalog_no: Op. 29
+composer_key: "brahms"
+composer_index_url: "composers/brahms/"
+composer_index_label: "勃拉姆斯全集"
 composer: "Johannes Brahms (约翰内斯·勃拉姆斯)"
 era: "Romantic"
 year: 1860
@@ -13,5 +16,3 @@ draft: false
 ---
 
 两首经文歌（Motets (2)），Op. 29。
-
-版本对照见本页“名盘演绎版本横向对比”一节；相关笔记见页底。
