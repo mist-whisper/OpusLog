@@ -1,0 +1,34 @@
+{{/* 索引筛选脚本：按体裁按钮 + 关键词（中文名 / 原文 / 编号）过滤作品行。首页与作曲家页共用。 */}}
+<script>
+(function () {
+  var currentGenre = 'all';
+  var query = '';
+  function applyFilter() {
+    document.querySelectorAll('.work-row').forEach(function (row) {
+      var genreOk = currentGenre === 'all' || row.dataset.genre === currentGenre;
+      var hay = (row.dataset.search || '').toLowerCase();
+      var queryOk = !query || hay.indexOf(query) !== -1;
+      row.style.display = (genreOk && queryOk) ? '' : 'none';
+    });
+    document.querySelectorAll('.genre-heading').forEach(function (h) {
+      var group = h.nextElementSibling;
+      var anyVisible = false;
+      while (group && !group.classList.contains('genre-heading')) {
+        if (group.classList && group.classList.contains('work-row') && group.style.display !== 'none') { anyVisible = true; break; }
+        group = group.nextElementSibling;
+      }
+      h.style.display = anyVisible ? '' : 'none';
+    });
+  }
+  window.filterGenre = function (genre, btn) {
+    currentGenre = genre;
+    document.querySelectorAll('.filter-btn[data-genre]').forEach(function (b) { b.classList.remove('active'); });
+    if (btn) { btn.classList.add('active'); }
+    applyFilter();
+  };
+  window.filterWorks = function (input) {
+    query = (input.value || '').trim().toLowerCase();
+    applyFilter();
+  };
+})();
+</script>

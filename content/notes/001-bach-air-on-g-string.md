@@ -2,6 +2,7 @@
 title: "No.001 | 巴赫《G弦上的咏叹调》：只用一根弦拉出的神圣与平静"
 date: 2026-07-21
 archive_id: "OPUS-001"
+aliases: ["/posts/001-bach-air-on-g-string/"]
 type: "studio"
 
 composer: "Johann Sebastian Bach (约翰·塞巴斯蒂安·巴赫)"

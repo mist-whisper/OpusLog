@@ -1,0 +1,21 @@
+{{/* 档案卡片：首页与分类页共用同一份代码。入参：. 为一篇笔记 Page。 */}}
+<article class="archive-card {{ .Params.type | default "studio" }}"
+         data-type="{{ .Params.type | default "studio" }}"
+         data-date="{{ .Date.Format "2006-01-02" }}"
+         data-rating="{{ .Params.rating | default 0 }}">
+  <div class="archive-head">
+    <span>{{ .Params.archive_id | default "OPUS" }} · {{ .Date.Format "2006-01-02" }}</span>
+    <span class="{{ if eq .Params.type "live" }}type-live{{ else }}type-studio{{ end }}">
+      {{ if eq .Params.type "live" }}🎟️ 现场观演{{ else }}💿 唱片名盘{{ end }}
+    </span>
+  </div>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <div>
+    <span class="meta-badge">🎼 {{ .Params.composer }}</span>
+    {{ if .Params.catalog_no }}<span class="meta-badge meta-catalog">{{ .Params.catalog_no }}</span>{{ end }}
+    {{ if .Params.era }}<span class="meta-badge">🏛️ {{ index .Site.Params.eras .Params.era | default .Params.era }}</span>{{ end }}
+    {{ if .Params.rating }}<span class="meta-badge" style="color: #B8860B;">⭐ {{ .Params.rating }}</span>{{ end }}
+  </div>
+  <p class="archive-summary">{{ .Summary | truncate 120 }}</p>
+  <div><a href="{{ .RelPermalink }}" class="read-more">阅读完整档案 →</a></div>
+</article>

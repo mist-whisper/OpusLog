@@ -2,6 +2,7 @@
 title: "No.003 | 现场观演：马勒《第五交响曲》第四乐章极致的安宁与屏息"
 date: 2026-07-21
 archive_id: "OPUS-003"
+aliases: ["/posts/003-shso-mahler-5/"]
 type: "live"
 
 composer: "Gustav Mahler (古斯塔夫·马勒)"

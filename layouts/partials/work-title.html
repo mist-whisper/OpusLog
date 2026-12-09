@@ -1,0 +1,6 @@
+{{/* 作品标题：第一行中文名大字，第二行英文或原文小字。全站统一用这个 partial。入参：. 为一个 map 或 page，取 .title_zh / .title_original（或 .Params 对应字段）。 */}}
+{{ $zh := .title_zh | default .Params.title_zh | default .Title }}
+{{ $orig := .title_original | default .Params.title_original | default .Params.work_title }}
+{{ $url := .url | default .RelPermalink }}
+<h3 class="work-title-zh">{{ if $url }}<a href="{{ $url }}">{{ $zh }}</a>{{ else }}{{ $zh }}{{ end }}</h3>
+{{ if $orig }}<p class="work-title-original">{{ $orig }}</p>{{ end }}

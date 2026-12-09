@@ -2,6 +2,7 @@
 title: "No.002 | 拉威尔《悼念公主的帕凡舞曲》：并非悲伤，而是一幅西班牙宫廷画卷"
 date: 2026-07-21
 archive_id: "OPUS-002"
+aliases: ["/posts/002-ravel-pavane/"]
 type: "studio"
 
 composer: "Maurice Ravel (莫里斯·拉威尔)"

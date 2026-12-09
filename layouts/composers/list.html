@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="breadcrumb"><a href="{{ .Site.BaseURL }}">首页</a> / 作曲家索引</div>
+<h1 class="page-title">{{ .Title }}</h1>
+{{ .Content }}
+
+{{ if eq .Params.composer_key "brahms" }}
+  {{ $works := site.Data.works.brahms.works }}
+  <p class="section-sub">共 {{ len $works }} 首（Op. 1–122 按套计 125 首 + WoO 14 首）。数据唯一来源：<code>data/works/brahms.yaml</code>。</p>
+  {{ partial "brahms-index.html" . }}
+{{ else }}
+  <div class="version-empty">这位作曲家的全集尚未整理。本次只做勃拉姆斯，德沃夏克与拉威尔按同一格式随后补齐，不在这里先放未经核对的条目。</div>
+{{ end }}
+{{ end }}
