@@ -8,7 +8,7 @@ catalog_alt: Op. 82
 composer_key: "dvorak"
 composer_index_url: "composers/dvorak/"
 composer_index_label: "德沃夏克全集"
-composer: "Antonín Dvořák (安东尼·德沃夏克)"
+composer: "Antonín Dvořák (安东宁·德沃夏克)"
 era: "Romantic"
 year: 1887–88
 genre_zh: 声乐
