@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article>
+  <div class="breadcrumb">
+    <a href="{{ .Site.BaseURL }}">首页</a> /
+    <a href="/composers/brahms/">勃拉姆斯全集</a> / 作品详情
+  </div>
+
+  {{/* 作品标题：中文大字 + 原文小字 */}}
+  <h1 class="work-title-zh" style="font-size: 1.6rem;">{{ .Params.title_zh }}</h1>
+  {{ with .Params.title_original }}<p class="work-title-original" style="font-size: 1rem;">{{ . }}</p>{{ end }}
+
+  {{ partial "meta-panel.html" . }}
+
+  {{ with .Params.notes }}<blockquote>{{ . }}</blockquote>{{ end }}
+
+  <h2 class="section-title">💿 名盘演绎版本横向对比</h2>
+  {{ partial "version-table.html" . }}
+
+  {{/* 相关笔记：notes 里 work_id 与本页 id 相同的篇目 */}}
+  {{ $related := where (where .Site.RegularPages "Section" "notes") "Params.work_id" .Params.work_id }}
+  {{ if $related }}
+  <h2 class="section-title">📝 相关笔记</h2>
+  <div class="archive-list">
+    {{ range $related }}{{ partial "archive-card.html" . }}{{ end }}
+  </div>
+  {{ end }}
+
+  <div class="article-foot">
+    索引编号：{{ .Params.work_id }} | 数据来源：data/works/brahms.yaml（译名标注见该文件）
+  </div>
+</article>
+{{ end }}

@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="breadcrumb"><a href="{{ .Site.BaseURL }}">首页</a> / 笔记</div>
+<h1 class="page-title">📝 导赏与赏析笔记</h1>
+<p class="section-sub">笔记是二级内容：每篇都挂在某一首作品下面，作品页里也会链过来。这里共 {{ len .Pages }} 篇。</p>
+<div class="archive-list">
+  {{ range .Pages.ByDate.Reverse }}
+    {{ partial "archive-card.html" . }}
+  {{ end }}
+</div>
+{{ end }}

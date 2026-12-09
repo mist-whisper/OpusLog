@@ -1,0 +1,27 @@
+{{/* 古典乐元数据面板。作品页与笔记页共用。入参：. 为当前 Page。 */}}
+<div class="meta-panel">
+  <div class="meta-grid">
+    {{ with .Params.composer }}<div><strong>🎼 作曲家：</strong>{{ . }}</div>{{ end }}
+    {{ with .Params.catalog_no }}<div><strong>🔢 作品编号：</strong><span class="meta-catalog">{{ . }}</span></div>{{ end }}
+    {{ with .Params.catalog_alt }}<div><strong>🔢 另一编号：</strong><span class="meta-catalog">{{ . }}</span></div>{{ end }}
+    {{ with .Params.era }}<div><strong>🏛️ 音乐时期：</strong>{{ index $.Site.Params.eras . | default . }}</div>{{ end }}
+    {{ with .Params.year }}<div><strong>📅 创作年份：</strong>{{ . }}</div>{{ end }}
+    {{ with .Params.genre_zh }}<div><strong>🎵 体裁：</strong>{{ . }}</div>{{ end }}
+    {{ with .Params.movements }}<div><strong>🎼 乐章 / 首数：</strong>{{ . }}</div>{{ end }}
+    {{ with .Params.rating }}<div><strong>⭐ 个人评分：</strong>{{ . }} / 5.0</div>{{ end }}
+    {{ with .Params.performance }}
+      {{ with .conductor }}<div><strong>🪄 指挥：</strong>{{ . }}</div>{{ end }}
+      {{ with .orchestra }}<div><strong>🎻 乐团：</strong>{{ . }}</div>{{ end }}
+      {{ with .venue }}<div><strong>🏛️ 场地：</strong>{{ . }}</div>{{ end }}
+      {{ with .seat }}<div><strong>🪑 坐席：</strong>{{ . }}</div>{{ end }}
+    {{ end }}
+  </div>
+  {{ if .GetTerms "tags" }}
+  <div class="meta-tags">
+    <strong>🏷️ 标签：</strong>
+    {{ range .GetTerms "tags" }}
+      <span class="meta-badge"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></span>
+    {{ end }}
+  </div>
+  {{ end }}
+</div>

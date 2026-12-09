@@ -1,0 +1,1644 @@
+# 勃拉姆斯全集索引 · 数据唯一来源
+# 译名规则：Apple 古典乐或其他权威中文来源有译名的优先采用并标注 authoritative；
+# 没有的按通俗口径自译并标注 self-translated。不要把未核实的译名写成定论。
+# 作品页（content/works/brahms/）由 scripts/generate-work-pages.py 从本文件生成，
+# 不要手工改作品页，改这里再重新生成。
+composer: Johannes Brahms
+composer_zh: 约翰内斯·勃拉姆斯
+catalogue: Op. 1–122 + WoO（McCorkle 目录）
+sources:
+- IMSLP, List of works by Johannes Brahms
+- Wikipedia (EN), List of compositions by Johannes Brahms
+counting: 按套算一条；同一作品的本人改编版（Op. 18b/34b/52a/56b/65a）折叠为备注，不单列；排除遗失、草稿、51 首练习曲（WoO 6）、他人协奏曲华彩段（WoO 11–15）、礼仪片段与附录（Anh.）。
+works:
+- id: BRA-Op1
+  opus: Op. 1
+  title_zh: C大调第一钢琴奏鸣曲
+  title_original: Piano Sonata No. 1 in C major
+  title_en: Piano Sonata No. 1 in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1852–53
+  genre: Piano
+  movements: 4
+  version_count: 0
+  key: C major
+- id: BRA-Op2
+  opus: Op. 2
+  title_zh: 升F小调第二钢琴奏鸣曲
+  title_original: Piano Sonata No. 2 in F-sharp minor
+  title_en: Piano Sonata No. 2 in F-sharp minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1852'
+  genre: Piano
+  movements: 4
+  version_count: 0
+  key: F-sharp minor
+- id: BRA-Op3
+  opus: Op. 3
+  title_zh: 六首歌曲
+  title_original: Songs (6)
+  title_en: Songs (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1852–53
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op4
+  opus: Op. 4
+  title_zh: 降E小调谐谑曲
+  title_original: Scherzo in E-flat minor
+  title_en: Scherzo in E-flat minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1851'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: E-flat minor
+- id: BRA-Op5
+  opus: Op. 5
+  title_zh: F小调第三钢琴奏鸣曲
+  title_original: Piano Sonata No. 3 in F minor
+  title_en: Piano Sonata No. 3 in F minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1853'
+  genre: Piano
+  movements: 5
+  version_count: 0
+  key: F minor
+- id: BRA-Op6
+  opus: Op. 6
+  title_zh: 六首歌曲
+  title_original: Songs (6)
+  title_en: Songs (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1852–53
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op7
+  opus: Op. 7
+  title_zh: 六首歌曲
+  title_original: Songs (6)
+  title_en: Songs (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1851–53
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op8
+  opus: Op. 8
+  title_zh: B大调第一钢琴三重奏
+  title_original: Piano Trio No. 1 in B major
+  title_en: Piano Trio No. 1 in B major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1853–54, rev. 1889
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B major
+- id: BRA-Op9
+  opus: Op. 9
+  title_zh: 舒曼主题变奏曲
+  title_original: Variations on a Theme by Robert Schumann in F-sharp minor
+  title_en: Variations on a Theme by Robert Schumann in F-sharp minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1854'
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: F-sharp minor
+  notes: 主题与 16 段变奏
+- id: BRA-Op10
+  opus: Op. 10
+  title_zh: 四首叙事曲
+  title_original: Ballades (4)
+  title_en: Ballades (4)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1854'
+  genre: Piano
+  movements: 4
+  version_count: 0
+- id: BRA-Op11
+  opus: Op. 11
+  title_zh: D大调第一小夜曲
+  title_original: Serenade No. 1 in D major
+  title_en: Serenade No. 1 in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1857–58
+  genre: Orchestral
+  movements: 6
+  version_count: 0
+  key: D major
+- id: BRA-Op12
+  opus: Op. 12
+  title_zh: 圣母颂
+  title_original: Ave Maria in F major
+  title_en: Ave Maria in F major
+  title_source: self-translated
+  title_source_note: 自译：Ave Maria 通译
+  year: '1858'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  key: F major
+- id: BRA-Op13
+  opus: Op. 13
+  title_zh: 葬礼之歌
+  title_original: Begräbnisgesang in C minor
+  title_en: Funeral Song in C minor
+  title_source: self-translated
+  title_source_note: 自译：Begräbnisgesang 直译
+  year: '1858'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  key: C minor
+- id: BRA-Op14
+  opus: Op. 14
+  title_zh: 八首歌曲与浪漫曲
+  title_original: Lieder and Romances (8)
+  title_en: Lieder and Romances (8)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲与浪漫曲
+  year: '1858'
+  genre: Vocal
+  movements: 8
+  version_count: 0
+- id: BRA-Op15
+  opus: Op. 15
+  title_zh: D小调第一钢琴协奏曲
+  title_original: Piano Concerto No. 1 in D minor
+  title_en: Piano Concerto No. 1 in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1854–59
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: D minor
+- id: BRA-Op16
+  opus: Op. 16
+  title_zh: A大调第二小夜曲
+  title_original: Serenade No. 2 in A major
+  title_en: Serenade No. 2 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1858–59, rev. 1875
+  genre: Orchestral
+  movements: 5
+  version_count: 0
+  key: A major
+- id: BRA-Op17
+  opus: Op. 17
+  title_zh: 四首歌曲（女声合唱）
+  title_original: Songs (4)
+  title_en: Songs (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲，注明女声合唱编制
+  year: '1860'
+  genre: Choral
+  movements: 4
+  version_count: 0
+  notes: 女声合唱，配两支圆号与竖琴
+- id: BRA-Op18
+  opus: Op. 18
+  title_zh: 降B大调第一弦乐六重奏
+  title_original: String Sextet No. 1 in B-flat major
+  title_en: String Sextet No. 1 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1859–60
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B-flat major
+  notes: 第二乐章另有钢琴改编版 Op. 18b
+- id: BRA-Op19
+  opus: Op. 19
+  title_zh: 五首歌曲
+  title_original: Poems (5)
+  title_en: Poems (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1858–59
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op20
+  opus: Op. 20
+  title_zh: 三首二重唱
+  title_original: Duets (3)
+  title_en: Duets (3)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 二重唱
+  year: 1858–60
+  genre: Vocal
+  movements: 3
+  version_count: 0
+- id: BRA-Op21-1
+  opus: Op. 21/1
+  title_zh: D大调原创主题变奏曲
+  title_original: Variations on an Original Theme in D major
+  title_en: Variations on an Original Theme in D major
+  title_source: self-translated
+  title_source_note: 自译：Variations on an Original Theme 直译
+  year: '1857'
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: D major
+  notes: 主题与 11 段变奏
+- id: BRA-Op21-2
+  opus: Op. 21/2
+  title_zh: D大调匈牙利歌曲主题变奏曲
+  title_original: Variations on a Hungarian Song in D major
+  title_en: Variations on a Hungarian Song in D major
+  title_source: self-translated
+  title_source_note: 自译：Variations on a Hungarian Song 直译
+  year: 约 1853–56
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: D major
+  notes: 主题与 13 段变奏；年份不确定
+- id: BRA-Op22
+  opus: Op. 22
+  title_zh: 七首圣母玛利亚之歌
+  title_original: Marienlieder
+  title_en: Songs of Mary
+  title_source: self-translated
+  title_source_note: 自译：Marienlieder 直译
+  year: '1859'
+  genre: Choral
+  movements: 7
+  version_count: 0
+- id: BRA-Op23
+  opus: Op. 23
+  title_zh: 舒曼主题变奏曲（四手联弹）
+  title_original: Variations on a Theme by Robert Schumann in E-flat major
+  title_en: Variations on a Theme by Robert Schumann in E-flat major
+  title_source: self-translated
+  title_source_note: 自译：注明四手联弹编制
+  year: '1861'
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: E-flat major
+  notes: 四手联弹；主题与 10 段变奏
+- id: BRA-Op24
+  opus: Op. 24
+  title_zh: 亨德尔主题变奏曲与赋格
+  title_original: Variations and Fugue on a Theme by Handel in B-flat major
+  title_en: Variations and Fugue on a Theme by Handel in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1861'
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: B-flat major
+  notes: 25 段变奏与赋格
+- id: BRA-Op25
+  opus: Op. 25
+  title_zh: G小调第一钢琴四重奏
+  title_original: Piano Quartet No. 1 in G minor
+  title_en: Piano Quartet No. 1 in G minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1861'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G minor
+- id: BRA-Op26
+  opus: Op. 26
+  title_zh: A大调第二钢琴四重奏
+  title_original: Piano Quartet No. 2 in A major
+  title_en: Piano Quartet No. 2 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1861'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A major
+- id: BRA-Op27
+  opus: Op. 27
+  title_zh: 诗篇第十三篇
+  title_original: Psalm 13 in G minor–G major
+  title_en: Psalm 13 in G minor–G major
+  title_source: self-translated
+  title_source_note: 自译：Psalm 13 直译
+  year: '1859'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  key: G minor–G major
+- id: BRA-Op28
+  opus: Op. 28
+  title_zh: 四首二重唱
+  title_original: Duets (4)
+  title_en: Duets (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 二重唱
+  year: 1860–62
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op29
+  opus: Op. 29
+  title_zh: 两首经文歌
+  title_original: Motets (2)
+  title_en: Motets (2)
+  title_source: self-translated
+  title_source_note: 自译：Motets 通译
+  year: '1860'
+  genre: Choral
+  movements: 2
+  version_count: 0
+- id: BRA-Op30
+  opus: Op. 30
+  title_zh: 圣歌
+  title_original: Geistliches Lied
+  title_en: Sacred Song
+  title_source: self-translated
+  title_source_note: 自译：Geistliches Lied 直译
+  year: '1856'
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: BRA-Op31
+  opus: Op. 31
+  title_zh: 三首四重唱
+  title_original: Quartets (3)
+  title_en: Quartets (3)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 四重唱
+  year: 1859–63
+  genre: Vocal
+  movements: 3
+  version_count: 0
+- id: BRA-Op32
+  opus: Op. 32
+  title_zh: 九首歌曲
+  title_original: Lieder and Songs (9)
+  title_en: Lieder and Songs (9)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1864'
+  genre: Vocal
+  movements: 9
+  version_count: 0
+- id: BRA-Op33
+  opus: Op. 33
+  title_zh: 十五首浪漫曲
+  title_original: Romances (15), from Tieck's "Die schöne Magelone"
+  title_en: Romances from Tieck's "Die schöne Magelone"
+  title_source: self-translated
+  title_source_note: 自译：Romances from Tieck's Die schöne Magelone 直译
+  year: 1861–69
+  genre: Vocal
+  movements: 15
+  version_count: 0
+  notes: 玛加洛娜浪漫曲
+- id: BRA-Op34
+  opus: Op. 34
+  title_zh: F小调钢琴五重奏
+  title_original: Piano Quintet in F minor
+  title_en: Piano Quintet in F minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1862–64
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F minor
+  notes: 另有双钢琴版 Op. 34b
+- id: BRA-Op35
+  opus: Op. 35
+  title_zh: 帕格尼尼主题变奏曲
+  title_original: Variations on a Theme by Paganini in A minor
+  title_en: Variations on a Theme by Paganini in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1862–63
+  genre: Piano
+  movements: null
+  version_count: 0
+  key: A minor
+  notes: 两册，各 14 段变奏
+- id: BRA-Op36
+  opus: Op. 36
+  title_zh: G大调第二弦乐六重奏
+  title_original: String Sextet No. 2 in G major
+  title_en: String Sextet No. 2 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1864–65
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G major
+- id: BRA-Op37
+  opus: Op. 37
+  title_zh: 三首圣咏合唱
+  title_original: Sacred Choruses (3)
+  title_en: Sacred Choruses (3)
+  title_source: self-translated
+  title_source_note: 自译：Sacred Choruses 直译
+  year: 1859–63
+  genre: Choral
+  movements: 3
+  version_count: 0
+- id: BRA-Op38
+  opus: Op. 38
+  title_zh: E小调第一大提琴奏鸣曲
+  title_original: Cello Sonata No. 1 in E minor
+  title_en: Cello Sonata No. 1 in E minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1862–65
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: E minor
+- id: BRA-Op39
+  opus: Op. 39
+  title_zh: 十六首圆舞曲
+  title_original: Waltzes (16)
+  title_en: Waltzes (16)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1865'
+  genre: Piano
+  movements: 16
+  version_count: 0
+  notes: 四手联弹；后有独奏版
+- id: BRA-Op40
+  opus: Op. 40
+  title_zh: 降E大调圆号三重奏
+  title_original: Horn Trio in E-flat major
+  title_en: Horn Trio in E-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1865'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E-flat major
+- id: BRA-Op41
+  opus: Op. 41
+  title_zh: 五首歌曲（合唱）
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲，注明合唱编制
+  year: 1861–62
+  genre: Choral
+  movements: 5
+  version_count: 0
+- id: BRA-Op42
+  opus: Op. 42
+  title_zh: 三首歌曲（合唱）
+  title_original: Songs (3)
+  title_en: Songs (3)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲，注明合唱编制
+  year: 1859–61
+  genre: Choral
+  movements: 3
+  version_count: 0
+- id: BRA-Op43
+  opus: Op. 43
+  title_zh: 四首歌曲
+  title_original: Songs (4)
+  title_en: Songs (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1857–64
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op44
+  opus: Op. 44
+  title_zh: 十二首歌曲与浪漫曲（合唱）
+  title_original: Lieder and Romances (12)
+  title_en: Lieder and Romances (12)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲与浪漫曲，注明合唱编制
+  year: 1859–60
+  genre: Choral
+  movements: 12
+  version_count: 0
+- id: BRA-Op45
+  opus: Op. 45
+  title_zh: 德意志安魂曲
+  title_original: Ein deutsches Requiem
+  title_en: A German Requiem
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1865–68
+  genre: Choral
+  movements: 7
+  version_count: 0
+- id: BRA-Op46
+  opus: Op. 46
+  title_zh: 四首歌曲
+  title_original: Lieder (4)
+  title_en: Lieder (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1864–68
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op47
+  opus: Op. 47
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1858–68
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op48
+  opus: Op. 48
+  title_zh: 七首歌曲
+  title_original: Lieder (7)
+  title_en: Lieder (7)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1853–68
+  genre: Vocal
+  movements: 7
+  version_count: 0
+- id: BRA-Op49
+  opus: Op. 49
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲；其中第 4 首为《摇篮曲》
+  year: 1867–68
+  genre: Vocal
+  movements: 5
+  version_count: 0
+  notes: 其中第 4 首为《摇篮曲》
+- id: BRA-Op50
+  opus: Op. 50
+  title_zh: 里纳尔多
+  title_original: Rinaldo
+  title_en: Rinaldo, cantata
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1863–68
+  genre: Choral
+  movements: 1
+  version_count: 0
+- id: BRA-Op51-1
+  opus: Op. 51/1
+  title_zh: C小调第一弦乐四重奏
+  title_original: String Quartet No. 1 in C minor
+  title_en: String Quartet No. 1 in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1866–73
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C minor
+- id: BRA-Op51-2
+  opus: Op. 51/2
+  title_zh: A小调第二弦乐四重奏
+  title_original: String Quartet No. 2 in A minor
+  title_en: String Quartet No. 2 in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1865–73
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: BRA-Op52
+  opus: Op. 52
+  title_zh: 爱之歌圆舞曲（十八首）
+  title_original: Liebeslieder-Walzer
+  title_en: Liebeslieder Waltzes
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名；异名：情歌圆舞曲（Apple Music 古典乐）
+  year: 1868–69
+  genre: Vocal
+  movements: 18
+  version_count: 0
+  notes: 另有钢琴独奏改编版 Op. 52a
+- id: BRA-Op53
+  opus: Op. 53
+  title_zh: 女低音狂想曲
+  title_original: Alt-Rhapsodie
+  title_en: Alto Rhapsody
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1869'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 女低音、男声合唱与管弦乐队
+- id: BRA-Op54
+  opus: Op. 54
+  title_zh: 命运之歌
+  title_original: Schicksalslied
+  title_en: Song of Destiny
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1868–71
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 命运之歌
+- id: BRA-Op55
+  opus: Op. 55
+  title_zh: 凯旋之歌
+  title_original: Triumphlied
+  title_en: Song of Victory
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1870–71
+  genre: Choral
+  movements: 3
+  version_count: 0
+  notes: 凯旋之歌
+- id: BRA-Op56
+  opus: Op. 56
+  title_zh: 海顿主题变奏曲
+  title_original: Variations on a Theme by Haydn ("St. Anthony Variations") in B-flat major
+  title_en: Variations on a Theme by Haydn in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1873'
+  genre: Orchestral
+  movements: null
+  version_count: 0
+  key: B-flat major
+  notes: 主题、8 段变奏与终曲；另有双钢琴版 Op. 56b
+- id: BRA-Op57
+  opus: Op. 57
+  title_zh: 八首歌曲
+  title_original: Lieder and Songs (8)
+  title_en: Lieder and Songs (8)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1871'
+  genre: Vocal
+  movements: 8
+  version_count: 0
+- id: BRA-Op58
+  opus: Op. 58
+  title_zh: 八首歌曲
+  title_original: Lieder and Songs (8)
+  title_en: Lieder and Songs (8)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1871'
+  genre: Vocal
+  movements: 8
+  version_count: 0
+- id: BRA-Op59
+  opus: Op. 59
+  title_zh: 八首歌曲
+  title_original: Lieder and Songs (8)
+  title_en: Lieder and Songs (8)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1870–73
+  genre: Vocal
+  movements: 8
+  version_count: 0
+- id: BRA-Op60
+  opus: Op. 60
+  title_zh: C小调第三钢琴四重奏
+  title_original: Piano Quartet No. 3 ("Werther") in C minor
+  title_en: Piano Quartet No. 3 ("Werther") in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1855–75
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C minor
+- id: BRA-Op61
+  opus: Op. 61
+  title_zh: 四首二重唱
+  title_original: Duets (4)
+  title_en: Duets (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 二重唱
+  year: 1852–74
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op62
+  opus: Op. 62
+  title_zh: 七首歌曲（合唱）
+  title_original: Lieder (7)
+  title_en: Lieder (7)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲，注明合唱编制
+  year: '1874'
+  genre: Choral
+  movements: 7
+  version_count: 0
+- id: BRA-Op63
+  opus: Op. 63
+  title_zh: 九首歌曲
+  title_original: Lieder and Songs (9)
+  title_en: Lieder and Songs (9)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1873–74
+  genre: Vocal
+  movements: 9
+  version_count: 0
+- id: BRA-Op64
+  opus: Op. 64
+  title_zh: 三首四重唱
+  title_original: Quartets (3)
+  title_en: Quartets (3)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 四重唱
+  year: 1864–74
+  genre: Vocal
+  movements: 3
+  version_count: 0
+- id: BRA-Op65
+  opus: Op. 65
+  title_zh: 新爱之歌圆舞曲（十五首）
+  title_original: Neue Liebeslieder-Walzer
+  title_en: Neue Liebeslieder Waltzes
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名；异名：新情歌（Apple Music 古典乐）
+  year: '1874'
+  genre: Vocal
+  movements: 15
+  version_count: 0
+  notes: 另有四手联弹版 Op. 65a
+- id: BRA-Op66
+  opus: Op. 66
+  title_zh: 五首二重唱
+  title_original: Duets (5)
+  title_en: Duets (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 二重唱
+  year: 1873–75
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op67
+  opus: Op. 67
+  title_zh: 降B大调第三弦乐四重奏
+  title_original: String Quartet No. 3 in B-flat major
+  title_en: String Quartet No. 3 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1875'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B-flat major
+- id: BRA-Op68
+  opus: Op. 68
+  title_zh: C小调第一交响曲
+  title_original: Symphony No. 1 in C minor
+  title_en: Symphony No. 1 in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1862–76
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: C minor
+- id: BRA-Op69
+  opus: Op. 69
+  title_zh: 九首歌曲
+  title_original: Songs (9)
+  title_en: Songs (9)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1877'
+  genre: Vocal
+  movements: 9
+  version_count: 0
+- id: BRA-Op70
+  opus: Op. 70
+  title_zh: 四首歌曲
+  title_original: Songs (4)
+  title_en: Songs (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1875–77
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op71
+  opus: Op. 71
+  title_zh: 五首歌曲
+  title_original: Songs (5)
+  title_en: Songs (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1877'
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op72
+  opus: Op. 72
+  title_zh: 五首歌曲
+  title_original: Songs (5)
+  title_en: Songs (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1876–77
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op73
+  opus: Op. 73
+  title_zh: D大调第二交响曲
+  title_original: Symphony No. 2 in D major
+  title_en: Symphony No. 2 in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1877'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: D major
+- id: BRA-Op74
+  opus: Op. 74
+  title_zh: 两首经文歌
+  title_original: Motets (2)
+  title_en: Motets (2)
+  title_source: self-translated
+  title_source_note: 自译：Motets 通译
+  year: 1863–77
+  genre: Choral
+  movements: 2
+  version_count: 0
+- id: BRA-Op75
+  opus: Op. 75
+  title_zh: 四首叙事曲与浪漫曲
+  title_original: Ballades and Romances (4)
+  title_en: Ballades and Romances (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 叙事曲与浪漫曲
+  year: 1877–78
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op76
+  opus: Op. 76
+  title_zh: 八首钢琴小品
+  title_original: Piano Pieces (8)
+  title_en: Piano Pieces (8)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1871–78
+  genre: Piano
+  movements: 8
+  version_count: 0
+- id: BRA-Op77
+  opus: Op. 77
+  title_zh: D大调小提琴协奏曲
+  title_original: Violin Concerto in D major
+  title_en: Violin Concerto in D major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1878'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: D major
+- id: BRA-Op78
+  opus: Op. 78
+  title_zh: G大调第一小提琴奏鸣曲
+  title_original: Violin Sonata No. 1 ("Rain") in G major
+  title_en: Violin Sonata No. 1 ("Rain") in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1878–79
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: G major
+  notes: 又名《雨之歌》奏鸣曲
+- id: BRA-Op79
+  opus: Op. 79
+  title_zh: 两首狂想曲
+  title_original: Rhapsodies (2)
+  title_en: Rhapsodies (2)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1879'
+  genre: Piano
+  movements: 2
+  version_count: 0
+- id: BRA-Op80
+  opus: Op. 80
+  title_zh: 学院节庆序曲
+  title_original: Academic Festival Overture in C minor
+  title_en: Academic Festival Overture in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》作“大学庆典序曲”，大陆乐团节目单多作“学院节庆序曲”，从后者
+  year: '1880'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: C minor
+- id: BRA-Op81
+  opus: Op. 81
+  title_zh: 悲剧序曲
+  title_original: Tragic Overture in D minor
+  title_en: Tragic Overture in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1880'
+  genre: Orchestral
+  movements: 1
+  version_count: 0
+  key: D minor
+- id: BRA-Op82
+  opus: Op. 82
+  title_zh: 悲歌
+  title_original: Nänie
+  title_en: Nänie
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1880–81
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 挽歌
+- id: BRA-Op83
+  opus: Op. 83
+  title_zh: 降B大调第二钢琴协奏曲
+  title_original: Piano Concerto No. 2 in B-flat major
+  title_en: Piano Concerto No. 2 in B-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1878–81
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: B-flat major
+- id: BRA-Op84
+  opus: Op. 84
+  title_zh: 五首浪漫曲与歌曲
+  title_original: Romances and Songs (5)
+  title_en: Romances and Songs (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 浪漫曲与歌曲
+  year: 1881–82
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op85
+  opus: Op. 85
+  title_zh: 六首歌曲
+  title_original: Lieder (6)
+  title_en: Lieder (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1878–82
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op86
+  opus: Op. 86
+  title_zh: 六首歌曲
+  title_original: Lieder (6)
+  title_en: Lieder (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1877–82
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op87
+  opus: Op. 87
+  title_zh: C大调第二钢琴三重奏
+  title_original: Piano Trio No. 2 in C major
+  title_en: Piano Trio No. 2 in C major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1880–82
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C major
+- id: BRA-Op88
+  opus: Op. 88
+  title_zh: F大调第一弦乐五重奏
+  title_original: String Quintet No. 1 in F major
+  title_en: String Quintet No. 1 in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1882'
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: F major
+- id: BRA-Op89
+  opus: Op. 89
+  title_zh: 命运女神之歌
+  title_original: Gesang der Parzen
+  title_en: Song of the Fates
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1882'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  notes: 帕耳开之歌
+- id: BRA-Op90
+  opus: Op. 90
+  title_zh: F大调第三交响曲
+  title_original: Symphony No. 3 in F major
+  title_en: Symphony No. 3 in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1883'
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: F major
+- id: BRA-Op91
+  opus: Op. 91
+  title_zh: 两首歌曲（女低音、中提琴与钢琴）
+  title_original: Songs (2)
+  title_en: Songs (2)
+  title_source: self-translated
+  title_source_note: 自译：注明编制
+  year: 1863–84
+  genre: Vocal
+  movements: 2
+  version_count: 0
+  notes: 女低音、中提琴与钢琴
+- id: BRA-Op92
+  opus: Op. 92
+  title_zh: 四首四重唱
+  title_original: Quartets (4)
+  title_en: Quartets (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 四重唱
+  year: 1877–84
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op93
+  opus: Op. 93
+  title_zh: 六首歌曲与浪漫曲；《席间歌》
+  title_original: Songs and Romances (6) / Tafellied
+  title_en: Songs and Romances (6) / Tafellied
+  title_source: self-translated
+  title_source_note: 自译：Op. 93a 六首歌曲与浪漫曲，Op. 93b《席间歌》
+  year: 1883–84
+  genre: Choral
+  movements: 6
+  version_count: 0
+  notes: Op. 93a 六首歌曲与浪漫曲；Op. 93b《席间歌》
+- id: BRA-Op94
+  opus: Op. 94
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1883–84
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op95
+  opus: Op. 95
+  title_zh: 七首歌曲
+  title_original: Lieder (7)
+  title_en: Lieder (7)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1883–84
+  genre: Vocal
+  movements: 7
+  version_count: 0
+- id: BRA-Op96
+  opus: Op. 96
+  title_zh: 四首歌曲
+  title_original: Lieder (4)
+  title_en: Lieder (4)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: '1884'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+- id: BRA-Op97
+  opus: Op. 97
+  title_zh: 六首歌曲
+  title_original: Lieder (6)
+  title_en: Lieder (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1884–85
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op98
+  opus: Op. 98
+  title_zh: E小调第四交响曲
+  title_original: Symphony No. 4 in E minor
+  title_en: Symphony No. 4 in E minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1884–85
+  genre: Orchestral
+  movements: 4
+  version_count: 0
+  key: E minor
+- id: BRA-Op99
+  opus: Op. 99
+  title_zh: F大调第二大提琴奏鸣曲
+  title_original: Cello Sonata No. 2 in F major
+  title_en: Cello Sonata No. 2 in F major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1886'
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: F major
+- id: BRA-Op100
+  opus: Op. 100
+  title_zh: A大调第二小提琴奏鸣曲
+  title_original: Violin Sonata No. 2 in A major
+  title_en: Violin Sonata No. 2 in A major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1886'
+  genre: Chamber
+  movements: 3
+  version_count: 0
+  key: A major
+- id: BRA-Op101
+  opus: Op. 101
+  title_zh: C小调第三钢琴三重奏
+  title_original: Piano Trio No. 3 in C minor
+  title_en: Piano Trio No. 3 in C minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1886'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: C minor
+- id: BRA-Op102
+  opus: Op. 102
+  title_zh: A小调双重协奏曲
+  title_original: Concerto for Violin and Cello ("Double Concerto") in A minor
+  title_en: Concerto for Violin and Cello in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1887'
+  genre: Orchestral
+  movements: 3
+  version_count: 0
+  key: A minor
+- id: BRA-Op103
+  opus: Op. 103
+  title_zh: 吉卜赛之歌（十一首）
+  title_original: Zigeunerlieder
+  title_en: Gypsy Songs
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》作“吉普赛之歌”，大陆多作“吉卜赛之歌”，从后者
+  year: '1887'
+  genre: Vocal
+  movements: 11
+  version_count: 0
+  notes: 吉卜赛之歌
+- id: BRA-Op104
+  opus: Op. 104
+  title_zh: 五首歌曲（合唱）
+  title_original: Songs (5)
+  title_en: Songs (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲，注明合唱编制
+  year: 1886–88
+  genre: Choral
+  movements: 5
+  version_count: 0
+- id: BRA-Op105
+  opus: Op. 105
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1886–88
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op106
+  opus: Op. 106
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1885–88
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op107
+  opus: Op. 107
+  title_zh: 五首歌曲
+  title_original: Lieder (5)
+  title_en: Lieder (5)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 歌曲
+  year: 1886–88
+  genre: Vocal
+  movements: 5
+  version_count: 0
+- id: BRA-Op108
+  opus: Op. 108
+  title_zh: D小调第三小提琴奏鸣曲
+  title_original: Violin Sonata No. 3 in D minor
+  title_en: Violin Sonata No. 3 in D minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1886–88
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: D minor
+- id: BRA-Op109
+  opus: Op. 109
+  title_zh: 三首节日与纪念箴言
+  title_original: Fest- und Gedenksprüche
+  title_en: Festival and Commemorative Verses
+  title_source: self-translated
+  title_source_note: 自译：Fest- und Gedenksprüche 直译
+  year: 1888–89
+  genre: Choral
+  movements: 3
+  version_count: 0
+  notes: 节日与纪念箴言
+- id: BRA-Op110
+  opus: Op. 110
+  title_zh: 三首经文歌
+  title_original: Motets (3)
+  title_en: Motets (3)
+  title_source: self-translated
+  title_source_note: 自译：Motets 通译
+  year: '1889'
+  genre: Choral
+  movements: 3
+  version_count: 0
+- id: BRA-Op111
+  opus: Op. 111
+  title_zh: G大调第二弦乐五重奏
+  title_original: String Quintet No. 2 in G major
+  title_en: String Quintet No. 2 in G major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1890'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: G major
+- id: BRA-Op112
+  opus: Op. 112
+  title_zh: 六首四重唱
+  title_original: Quartets (6)
+  title_en: Quartets (6)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 四重唱
+  year: 1888–91
+  genre: Vocal
+  movements: 6
+  version_count: 0
+- id: BRA-Op113
+  opus: Op. 113
+  title_zh: 十三首卡农
+  title_original: Canons (13)
+  title_en: Canons (13)
+  title_source: self-translated
+  title_source_note: 自译：按套曲首数 + 卡农
+  year: 1859–91
+  genre: Vocal
+  movements: 13
+  version_count: 0
+  notes: 女声合唱卡农集
+- id: BRA-Op114
+  opus: Op. 114
+  title_zh: A小调单簧管三重奏
+  title_original: Clarinet Trio in A minor
+  title_en: Clarinet Trio in A minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1891'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: A minor
+- id: BRA-Op115
+  opus: Op. 115
+  title_zh: B小调单簧管五重奏
+  title_original: Clarinet Quintet in B minor
+  title_en: Clarinet Quintet in B minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1891'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: B minor
+- id: BRA-Op116
+  opus: Op. 116
+  title_zh: 七首幻想曲
+  title_original: Fantasien
+  title_en: Fantasies
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1892'
+  genre: Piano
+  movements: 7
+  version_count: 0
+  notes: 幻想曲集
+- id: BRA-Op117
+  opus: Op. 117
+  title_zh: 三首间奏曲
+  title_original: Intermezzi
+  title_en: Intermezzos
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1892'
+  genre: Piano
+  movements: 3
+  version_count: 0
+  notes: 间奏曲集
+- id: BRA-Op118
+  opus: Op. 118
+  title_zh: 六首钢琴小品
+  title_original: Pieces (6)
+  title_en: Pieces (6)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1892–93
+  genre: Piano
+  movements: 6
+  version_count: 0
+  notes: 钢琴小品集
+- id: BRA-Op119
+  opus: Op. 119
+  title_zh: 四首钢琴小品
+  title_original: Pieces (4)
+  title_en: Pieces (4)
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1892–93
+  genre: Piano
+  movements: 4
+  version_count: 0
+  notes: 钢琴小品集
+- id: BRA-Op120-1
+  opus: Op. 120/1
+  title_zh: F小调第一单簧管奏鸣曲
+  title_original: Clarinet Sonata No. 1 in F minor
+  title_en: Clarinet Sonata No. 1 in F minor
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1894'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: F minor
+- id: BRA-Op120-2
+  opus: Op. 120/2
+  title_zh: 降E大调第二单簧管奏鸣曲
+  title_original: Clarinet Sonata No. 2 in E-flat major
+  title_en: Clarinet Sonata No. 2 in E-flat major
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1894'
+  genre: Chamber
+  movements: 4
+  version_count: 0
+  key: E-flat major
+- id: BRA-Op121
+  opus: Op. 121
+  title_zh: 四首严肃歌曲
+  title_original: Vier ernste Gesänge
+  title_en: Four Serious Songs
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名；异名：四首庄严之歌（中文维基作品列表）
+  year: '1896'
+  genre: Vocal
+  movements: 4
+  version_count: 0
+  notes: 严肃之歌
+- id: BRA-Op122
+  opus: Op. 122
+  title_zh: 十一首众赞歌前奏曲
+  title_original: Choralvorspiele
+  title_en: Chorale Preludes
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: '1896'
+  genre: Piano
+  movements: 11
+  version_count: 0
+  notes: 管风琴作品
+- id: BRA-WoO1
+  opus: WoO 1
+  title_zh: 匈牙利舞曲（二十一首）
+  title_original: Ungarische Tänze
+  title_en: Hungarian Dances
+  title_source: authoritative
+  title_source_note: 中文维基百科《布拉姆斯作品列表》所载通行译名
+  year: 1858–79
+  genre: Piano
+  movements: 21
+  version_count: 0
+  notes: 四手联弹；后有管弦乐改编
+- id: BRA-WoO2
+  opus: WoO 2
+  title_zh: C小调谐谑曲
+  title_original: Scherzo in C minor
+  title_en: Scherzo in C minor
+  title_source: self-translated
+  title_source_note: 自译：调性 + 谐谑曲
+  year: '1853'
+  genre: Chamber
+  movements: 1
+  version_count: 0
+  key: C minor
+  notes: F-A-E 奏鸣曲第三乐章，与舒曼、迪特里希合写
+- id: BRA-WoO3
+  opus: WoO 3
+  title_zh: 两首加沃特舞曲
+  title_original: Gavotten
+  title_en: Gavottes
+  title_source: self-translated
+  title_source_note: 自译：Gavottes 音译 + 舞曲
+  year: 约 1855
+  genre: Piano
+  movements: 2
+  version_count: 0
+  notes: 年份不确定
+- id: BRA-WoO4
+  opus: WoO 4
+  title_zh: 两首吉格舞曲
+  title_original: Giguen
+  title_en: Gigues
+  title_source: self-translated
+  title_source_note: 自译：Gigues 音译 + 舞曲
+  year: '1855'
+  genre: Piano
+  movements: 2
+  version_count: 0
+- id: BRA-WoO5
+  opus: WoO 5
+  title_zh: 两首萨拉班德舞曲
+  title_original: Sarabanden
+  title_en: Sarabandes
+  title_source: self-translated
+  title_source_note: 自译：Sarabandes 音译 + 舞曲
+  year: 1854–55
+  genre: Piano
+  movements: 2
+  version_count: 0
+- id: BRA-WoO7
+  opus: WoO 7
+  title_zh: 《哦，悲伤，哦，心痛》众赞歌前奏曲与赋格
+  title_original: Choralvorspiel und Fuge über "O Traurigkeit, o Herzeleid" in A minor
+  title_en: Chorale Prelude and Fugue on "O Traurigkeit, o Herzeleid" in A minor
+  title_source: self-translated
+  title_source_note: 自译：众赞歌歌词直译
+  year: 1856–73
+  genre: Piano
+  movements: 2
+  version_count: 0
+  key: A minor
+  notes: 管风琴作品
+- id: BRA-WoO8
+  opus: WoO 8
+  title_zh: 降A小调赋格
+  title_original: Fugue in A-flat minor
+  title_en: Fugue in A-flat minor
+  title_source: self-translated
+  title_source_note: 自译：调性 + 赋格
+  year: '1856'
+  genre: Piano
+  movements: 1
+  version_count: 0
+  key: A-flat minor
+  notes: 管风琴作品
+- id: BRA-WoO9
+  opus: WoO 9
+  title_zh: A小调前奏曲与赋格
+  title_original: Prelude and Fugue in A minor
+  title_en: Prelude and Fugue in A minor
+  title_source: self-translated
+  title_source_note: 自译：调性 + 前奏曲与赋格
+  year: '1856'
+  genre: Piano
+  movements: 2
+  version_count: 0
+  key: A minor
+  notes: 管风琴作品
+- id: BRA-WoO10
+  opus: WoO 10
+  title_zh: G小调前奏曲与赋格
+  title_original: Prelude and Fugue in G minor
+  title_en: Prelude and Fugue in G minor
+  title_source: self-translated
+  title_source_note: 自译：调性 + 前奏曲与赋格
+  year: '1857'
+  genre: Piano
+  movements: 2
+  version_count: 0
+  key: G minor
+  notes: 管风琴作品
+- id: BRA-WoO16
+  opus: WoO 16
+  title_zh: 小婚礼康塔塔
+  title_original: Kleine Hochzeitskantate in F major
+  title_en: Little Wedding Cantata in F major
+  title_source: self-translated
+  title_source_note: 自译：Kleine Hochzeitskantate 直译
+  year: '1874'
+  genre: Choral
+  movements: 1
+  version_count: 0
+  key: F major
+  notes: 小婚礼康塔塔
+- id: BRA-WoO21
+  opus: WoO 21
+  title_zh: 月夜
+  title_original: Mondnacht in A-flat major
+  title_en: Moonlit Night in A-flat major
+  title_source: self-translated
+  title_source_note: 自译：Mondnacht 直译
+  year: 约 1853
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  key: A-flat major
+  notes: 月夜；年份不确定
+- id: BRA-WoO22
+  opus: WoO 22
+  title_zh: 奥菲莉娅之歌（五首）
+  title_original: Ophelia-Lieder
+  title_en: Ophelia Songs
+  title_source: self-translated
+  title_source_note: 自译：Ophelia-Lieder 直译
+  year: '1873'
+  genre: Vocal
+  movements: 5
+  version_count: 0
+  notes: 奥菲莉娅之歌
+- id: BRA-WoO23
+  opus: WoO 23
+  title_zh: 雨之歌
+  title_original: Regenlied in G minor
+  title_en: Rain Song in G minor
+  title_source: self-translated
+  title_source_note: 自译：Regenlied 直译
+  year: '1872'
+  genre: Vocal
+  movements: 1
+  version_count: 0
+  key: G minor
+  notes: 雨之歌
+- id: BRA-WoO33
+  opus: WoO 33
+  title_zh: 德国民歌集（四十九首）
+  title_original: Deutsche Volkslieder
+  title_en: German Folk Songs
+  title_source: self-translated
+  title_source_note: 自译：Deutsche Volkslieder 直译
+  year: 1893–94
+  genre: Vocal
+  movements: 49
+  version_count: 0
+  notes: 德国民歌集（代表收一条；另有 WoO 31/32/34–38 各组，本次未逐条收）

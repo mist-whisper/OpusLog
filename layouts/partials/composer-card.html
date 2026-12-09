@@ -1,0 +1,10 @@
+{{/* 作曲家卡片（首页索引用）。入参：dict "name_zh" "name_original" "url" "count" "status" "blurb"。 */}}
+<article class="composer-card">
+  <h3>{{ if .url }}<a href="{{ .url }}">{{ .name_zh }}</a>{{ else }}{{ .name_zh }}{{ end }}</h3>
+  <div class="composer-original">{{ .name_original }}</div>
+  <p>{{ .blurb }}</p>
+  <div>
+    {{ if .count }}<span class="meta-badge">🎼 {{ .count }} 首作品</span>{{ end }}
+    {{ if eq .status "done" }}<span class="meta-badge">✅ 索引已整理</span>{{ else }}<span class="meta-badge coming">🕐 尚未整理</span>{{ end }}
+  </div>
+</article>

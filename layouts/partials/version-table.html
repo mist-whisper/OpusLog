@@ -1,0 +1,24 @@
+{{/* 名盘演绎版本对比表。入参：. 为当前 Page，读 .Params.versions（每条含 performer / ensemble / label / note / stars）。
+   没有版本数据时只显示占位，不编造录音版本。 */}}
+{{ if .Params.versions }}
+<div class="version-table-wrap">
+  <table class="version-table">
+    <thead>
+      <tr><th>指挥 / 独奏</th><th>乐团 / 编制</th><th>厂牌 &amp; 年份</th><th>演绎风格特质</th><th>推荐度</th></tr>
+    </thead>
+    <tbody>
+      {{ range .Params.versions }}
+      <tr>
+        <td class="performer">{{ .performer }}</td>
+        <td>{{ .ensemble }}</td>
+        <td>{{ .label }}</td>
+        <td>{{ .note }}</td>
+        <td class="stars">{{ .stars }}</td>
+      </tr>
+      {{ end }}
+    </tbody>
+  </table>
+</div>
+{{ else }}
+<div class="version-empty">版本对照尚未整理。本页只列作品本身，不为填满而编造录音版本；听过、核对过的版本会陆续挂在这里。</div>
+{{ end }}
