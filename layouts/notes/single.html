@@ -1,6 +1,6 @@
 {{ define "main" }}
 <article>
-  <div class="breadcrumb"><a href="{{ .Site.BaseURL }}">首页</a> / <a href="/notes/">笔记</a> / 档案详情</div>
+  <div class="breadcrumb"><a href="{{ .Site.BaseURL }}">首页</a> / <a href="{{ "notes/" | relLangURL }}">笔记</a> / 档案详情</div>
   <h1 class="page-title">{{ .Title }}</h1>
   {{ partial "meta-panel.html" . }}
   <div class="article-body">

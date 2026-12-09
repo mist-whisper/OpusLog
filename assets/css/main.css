@@ -89,7 +89,8 @@ blockquote {
 .work-title-zh a { color: var(--accent-red); }
 .work-title-original { margin: 0.15rem 0 0 0; font-size: 0.85rem; color: var(--faint); line-height: 1.5; }
 .work-meta { margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
-.work-meta .version-count { color: var(--gold); }
+.work-meta-sub { margin-top: 0.2rem; font-size: 0.78rem; color: var(--faint); }
+.work-meta-sub .version-count { color: var(--gold); }
 
 /* ---- 档案卡片（首页旧帖列表与分类页共用） ---- */
 .archive-card { background: var(--card-bg); border: 1px solid var(--border-color); padding: 1.5rem; margin-bottom: 1.5rem; border-radius: 4px; }
