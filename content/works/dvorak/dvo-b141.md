@@ -14,6 +14,9 @@ year: 1884–85
 genre_zh: 管弦乐
 movements: 4
 notes: 初版作第二交响曲
+background: "1884年12月13日动笔、1885年3月17日完成，受伦敦皇家爱乐协会委托并题献给该协会，动因之一是听了勃拉姆斯第三交响曲；1885年4月22日在伦敦圣詹姆斯厅首演，由德沃夏克本人指挥；初版时按第二交响曲出版。
+"
+background_source: Wikipedia (EN), Symphony No. 7 (Dvořák)
 draft: false
 ---
 

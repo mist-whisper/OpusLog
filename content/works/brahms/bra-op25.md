@@ -12,6 +12,9 @@ era: "Romantic"
 year: 1861
 genre_zh: 室内乐
 movements: 4
+background: "此曲作于1856至1861年间，为钢琴、小提琴、中提琴与大提琴而作。1861年，该曲在汉堡首演，克拉拉·舒曼担任钢琴；1862年11月16日，勃拉姆斯本人在维也纳与海尔梅斯贝格四重奏的成员合作演出了该曲。
+"
+background_source: Wikipedia (EN), Piano Quartet No. 1 (Brahms)（中文维基百科无独立条目）
 draft: false
 ---
 

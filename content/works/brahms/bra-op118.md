@@ -13,6 +13,9 @@ year: 1892–93
 genre_zh: 钢琴
 movements: 6
 notes: 钢琴小品集
+background: "1893年，勃拉姆斯在巴特伊舍尔完成这组六首钢琴小品，题献给克拉拉·舒曼，包括四首间奏曲、一首叙事曲与一首浪漫曲。
+"
+background_source: Wikipedia (EN), Six Pieces for Piano, Op. 118 (Brahms)（中文维基百科无独立条目）
 draft: false
 ---
 

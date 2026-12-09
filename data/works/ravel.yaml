@@ -210,6 +210,9 @@ works:
   version_count: 0
   notes: 原为歌剧计划，仅序曲完成并单独演出；四手联弹原版 M.17a；与声乐套曲 M.41《天方夜谭》不同作
 - id: RAV-M19
+  background: |
+    1899年作于巴黎音乐学院求学期间，当时师从福雷学习作曲，题献给赞助人波利尼亚克公主。拉威尔称此曲是想象中一位小公主昔日在西班牙宫廷跳帕凡舞曲的情景，并非悼念历史上某一位公主。1900年出版后反响平平，1902年4月5日由里卡多·维涅斯首演后迅速流行；拉威尔1910年又写出管弦乐版。
+  background_source: "中文维基百科《悼念公主的帕凡舞曲》条目"
   opus: M. 19
   title_zh: 悼念公主的帕凡舞曲
   title_original: Pavane pour une infante défunte
@@ -233,6 +236,9 @@ works:
   movements: 1
   version_count: 0
 - id: RAV-M30
+  background: |
+    1901年作于巴黎音乐学院求学期间，题献给老师加布里埃尔·福雷。拉威尔先在先锋艺术团体“阿帕奇”的聚会上亲自弹奏此曲。首次公开演出于1902年4月5日在巴黎普莱耶尔音乐厅，由里卡多·维涅斯在国民音乐协会的音乐会上演奏，同场还首演了《悼念公主的帕凡舞曲》。
+  background_source: "Wikipedia (EN), Jeux d'eau (Ravel)"
   opus: M. 30
   title_zh: 水之嬉戏
   title_original: "Jeux d'eau"
@@ -245,6 +251,9 @@ works:
   version_count: 0
   key: E major
 - id: RAV-M35
+  background: |
+    1902年12月至1903年4月写成，拉威尔28岁时完成，题献给老师加布里埃尔·福雷。结构仿照德彪西1893年的弦乐四重奏，但音乐语言与之形成对照。1904年3月5日在巴黎国民音乐协会的音乐会上由海曼四重奏首演。
+  background_source: "Wikipedia (EN), String Quartet (Ravel)"
   opus: M. 35
   title_zh: F大调弦乐四重奏曲
   title_original: Quatuor à cordes en fa majeur
@@ -269,6 +278,9 @@ works:
   version_count: 0
   notes: 保罗·格拉沃莱诗；管弦乐版 M.39a
 - id: RAV-M40
+  background: |
+    第一乐章写于1903年，应《每周评论》杂志的征稿：首乐章不超过75小节，拉威尔以笔名“Verla”（其姓名的变位词）投稿，征稿后因故取消。后两个乐章于1905年8月补写，全曲题献给好友伊达与西帕·戈德布斯基。1906年3月10日在里昂由波勒·德·莱斯唐完整首演，不久后由加布里埃尔·格罗夫莱在巴黎首演。
+  background_source: "Wikipedia (EN), Sonatine (Ravel)"
   opus: M. 40
   title_zh: 小奏鸣曲
   title_original: Sonatine
@@ -375,6 +387,9 @@ works:
   movements: 1
   version_count: 0
 - id: RAV-M52
+  background: |
+    拉威尔1907年看了弗朗-诺安的同名笑剧后决定谱曲，同年5至10月写出声乐谱，配器于1909年3月完成；剧本由弗朗-诺安据其1904年剧作改写。1911年5月19日在巴黎喜歌剧院首演，弗朗索瓦·吕尔曼指挥，与马斯奈的《泰蕾兹》同场上演。拉威尔自称此作是一部喜歌剧，西班牙色彩见于霍塔、哈巴涅拉与马拉加舞曲的运用。
+  background_source: "Wikipedia (EN), L'heure espagnole"
   opus: M. 52
   title_zh: 西班牙时光
   title_original: "L'Heure espagnole"
@@ -399,6 +414,9 @@ works:
   version_count: 0
   notes: 保罗·魏尔伦诗
 - id: RAV-M54
+  background: |
+    起源是拉威尔1895年为双钢琴写的《哈巴涅拉》，1907年他又写了三首姊妹篇，双钢琴版于当年10月完成，次年2月完成配器。1908年3月15日在巴黎夏特莱剧院首演，由爱德华·科隆指挥科隆管弦乐团演出。这是拉威尔最早的重要管弦乐作品之一，素材源于他的西班牙—巴斯克血统。
+  background_source: "Wikipedia (EN), Rapsodie espagnole"
   opus: M. 54
   title_zh: 西班牙狂想曲
   title_original: Rapsodie espagnole
@@ -411,6 +429,9 @@ works:
   version_count: 0
   notes: 四首：夜的前奏曲、马拉加舞曲、哈巴涅拉舞曲、节日；两架钢琴原版 M.54a
 - id: RAV-M55
+  background: |
+    1908年作曲，取材于阿洛伊修斯·贝特朗的散文诗集《夜之加斯帕尔》，三个乐章分别为《水妖》《绞刑架》《斯卡博》。三个乐章分别题献给钢琴家哈罗德·鲍尔、让·马尔诺与鲁道夫·甘兹。1909年1月9日在巴黎由里卡多·维涅斯首演；拉威尔有意让《斯卡博》比巴拉基列夫的《伊斯拉美》更难。
+  background_source: "Wikipedia (EN), Gaspard de la nuit"
   opus: M. 55
   title_zh: 夜之加斯帕尔
   title_original: Gaspard de la nuit
@@ -423,6 +444,9 @@ works:
   version_count: 0
   notes: 三首：水妖、绞刑架、斯卡博；据阿洛伊修斯·贝特朗诗
 - id: RAV-M57
+  background: |
+    1909年，谢尔盖·佳吉列夫为俄罗斯芭蕾舞团向拉威尔委约此作，剧本取材于古希腊作家朗戈斯的田园小说，编舞米哈伊尔·福金，美术与服装由莱昂·巴克斯特负责。拉威尔1909年动笔，1912年4月5日完成，并称之为“舞蹈交响曲”。1912年6月8日在巴黎夏特莱剧院首演，由皮埃尔·蒙特指挥，尼金斯基饰达芙妮、卡尔萨维娜饰克洛埃。
+  background_source: "中文维基百科《达夫尼与克罗伊》条目"
   opus: M. 57
   title_zh: 达芙妮与克洛埃
   title_original: Daphnis et Chloé
@@ -446,6 +470,9 @@ works:
   movements: 1
   version_count: 0
 - id: RAV-M60
+  background: |
+    1910年完成的四手联弹钢琴组曲，取材于佩罗、奥努瓦伯爵夫人与博蒙夫人的童话，题献给“我的小朋友美美与尚恩”，即好友戈德布斯基夫妇的两个孩子。原定由两个孩子首演，因他们怯场，改由让娜·勒莱与热纳维耶芙·迪罗尼于1910年4月20日首演。1911年拉威尔将其配器并扩充为芭蕾，1912年1月29日在巴黎艺术剧院首演。
+  background_source: "中文维基百科《鹅妈妈 (拉威尔)》条目"
   opus: M. 60
   title_zh: 鹅妈妈（四手联弹）
   title_original: Ma mère l'Oye
@@ -530,6 +557,9 @@ works:
   version_count: 0
   key: A minor
 - id: RAV-M68
+  background: |
+    1914至1917年间写成的独奏钢琴组曲，六个乐章仿照巴洛克舞曲组曲，每一乐章题献给一位在一战中阵亡的友人（一处为一对兄弟）。拉威尔称此作意在致敬法国巴洛克键盘组曲的趣味，而非特意模仿库普兰本人。1919年4月11日在巴黎加沃音乐厅由玛格丽特·隆首演；隆是末乐章题献者、音乐学家约瑟夫·德·马利亚夫的遗孀。同年拉威尔又写出省略两个乐章的管弦乐版。
+  background_source: "Wikipedia (EN), Le Tombeau de Couperin"
   opus: M. 68
   title_zh: 库普兰之墓
   title_original: Le Tombeau de Couperin
@@ -566,6 +596,9 @@ works:
   version_count: 0
   notes: 两架钢琴五手联弹；为里乔托·卡努杜《瓦尔达尔河之诗》而作
 - id: RAV-M71
+  background: |
+    巴黎歌剧院院长雅克·鲁谢在一战期间请科莱特写童话芭蕾剧本，科莱特八天写成，几经转手后于1917年交到拉威尔手中；他1920年春因精疲力竭一度停笔，后在蒙特卡洛歌剧院经理拉乌尔·冈斯堡的催促下完成。1925年3月21日在蒙特卡洛歌剧院首演，维克托·德·萨巴塔指挥，芭蕾场面由乔治·巴兰钦编舞。这是拉威尔的第二部歌剧，第一部是《西班牙时光》。
+  background_source: "Wikipedia (EN), L'enfant et les sortilèges"
   opus: M. 71
   title_zh: 小孩与魔法
   title_original: "L'Enfant et les sortilèges"
@@ -578,6 +611,9 @@ works:
   version_count: 0
   notes: 抒情幻想，两场；科莱特剧本
 - id: RAV-M72
+  background: |
+    构思可追溯至1906年，拉威尔当时以“维也纳”为题，计划写一部向圆舞曲体裁与约翰·施特劳斯二世致敬的作品。1919年2月至1920年写成，原受佳吉列夫委约作芭蕾，但佳吉列夫听过双钢琴缩谱后称其为“杰作”却“不是芭蕾”，拉威尔为此与他断交。1920年12月12日在巴黎以音乐会形式首演；拉威尔本人否认此作是对战后欧洲的写照。
+  background_source: "Wikipedia (EN), La valse"
   opus: M. 72
   title_zh: 圆舞曲
   title_original: La Valse
@@ -625,6 +661,9 @@ works:
   version_count: 0
   notes: 皮埃尔·德·龙萨诗；《龙萨之墓》合集之作；管弦乐版 M.75a（1935）
 - id: RAV-M76
+  background: |
+    受匈牙利小提琴家耶莉·达拉尼委约并题献给她；拉威尔听她演奏匈牙利民间曲调后获得灵感，写作时还参考了帕格尼尼的随想曲与李斯特的匈牙利狂想曲。原版为小提琴与钢琴（可加鲁特琴附件），1924年4月26日在伦敦伊奥利亚音乐厅首演，达拉尼拉小提琴、亨利·吉尔-马尔谢弹钢琴。管弦乐版同年10月19日在阿姆斯特丹首演，皮埃尔·蒙特指挥皇家音乐厅管弦乐团，塞缪尔·杜什金担任独奏。
+  background_source: "Wikipedia (EN), Tzigane"
   opus: M. 76
   title_zh: 茨冈狂想曲
   title_original: Tzigane
@@ -686,6 +725,9 @@ works:
   version_count: 0
   notes: 十位法国作曲家合集《珍妮的扇子》儿童芭蕾第一首（前奏曲）
 - id: RAV-M81
+  background: |
+    1928年作曲，受舞蹈家伊达·鲁宾斯坦委约。鲁宾斯坦原请拉威尔将阿尔贝尼斯《伊比利亚》中的六首改编为管弦乐，因已有他人编配且版权受限，拉威尔改为据西班牙波莱罗舞曲创作全新作品。1928年11月22日在巴黎歌剧院首演，由布罗尼斯拉娃·尼金斯卡编舞、亚历山大·伯努瓦设计布景，巴黎歌剧院管弦乐团由瓦尔特·斯特拉姆指挥。
+  background_source: "中文维基百科《波丽露 (拉威尔)》条目"
   opus: M. 81
   title_zh: 波莱罗
   title_original: Boléro
@@ -698,6 +740,9 @@ works:
   version_count: 0
   notes: 芭蕾舞剧；钢琴版 M.81a、四手联弹版 M.81b（1929）
 - id: RAV-M82
+  background: |
+    1929至1930年间与G大调协奏曲同时写成，受钢琴家保罗·维特根斯坦委约；维特根斯坦在一战中失去右臂。拉威尔为此研读了圣-桑、戈多夫斯基、车尔尼等人的左手钢琴作品。1932年1月5日在维也纳首演，维特根斯坦担任独奏，罗伯特·黑格尔指挥维也纳交响乐团；拉威尔最初曾请托斯卡尼尼指挥首演，被婉拒。
+  background_source: "Wikipedia (EN), Piano Concerto for the Left Hand (Ravel)"
   opus: M. 82
   title_zh: D大调左手钢琴协奏曲
   title_original: Concerto pour la main gauche
@@ -711,6 +756,9 @@ works:
   key: D major
   notes: 单乐章；两架钢琴版 M.82a（1930）
 - id: RAV-M83
+  background: |
+    1929至1931年间写成，是拉威尔倒数第二部作品，题献给钢琴家玛格丽特·隆。拉威尔早在1906年便想过以巴斯克主题写钢琴协奏曲，1913年重拾、1914年放弃，十五年后才重新动笔，写作期间又因保罗·维特根斯坦的左手协奏曲委约而一度搁置。1932年1月14日在巴黎普莱耶尔音乐厅首演，隆担任独奏，拉威尔指挥拉穆勒管弦乐团；他本想亲自担任独奏，因疲惫与健康原因让给了隆。
+  background_source: "Wikipedia (EN), Piano Concerto in G major (Ravel)"
   opus: M. 83
   title_zh: G大调钢琴协奏曲
   title_original: Concerto en sol majeur

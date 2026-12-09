@@ -12,6 +12,9 @@ era: "Romantic"
 year: 1880
 genre_zh: 管弦乐
 movements: 1
+background: "1880年夏，勃拉姆斯写成此曲，以答谢布雷斯劳大学授予他音乐荣誉博士学位，题献给该校。1881年1月4日，勃拉姆斯在布雷斯劳大学的特别集会上亲自指挥首演，并于同场接受学位。
+"
+background_source: 中文维基百科《大学庆典序曲》条目
 draft: false
 ---
 

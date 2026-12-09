@@ -810,6 +810,9 @@ works:
   version_count: 0
   notes: 摩拉维亚二重唱第四集
 - id: DVO-B70
+  background: |
+    1877年8月6日至9月28日写成，主题取自德沃夏克本人同年1月所作三首男声合唱曲（B.66）中的第三首《我是个提琴手》，应指挥家卢德维特·普罗哈兹卡之请，为筹建布拉格斯米霍夫新教堂的义演音乐会而作；1877年12月2日在布拉格若芬音乐厅首演，由普罗哈兹卡指挥临时剧院乐团；此后十年几无人演，1887年3月6日德沃夏克本人在鲁道夫音乐厅再指挥演出后，西姆罗克于1888年以Op. 78出版（作曲家原编号为Op. 28）。
+  background_source: "Wikipedia (EN), Symphonic Variations (Dvořák)"
   opus: B. 70
   opus_alt: Op. 78
   title_zh: 交响变奏曲
@@ -824,6 +827,9 @@ works:
   key: C major
   notes: 取材自 B.66 第 3 首《小提琴手》；主题与 27 段变奏
 - id: DVO-B71
+  background: |
+    草稿写于1876年2月19日至5月7日，1877年10月至11月13日改定为独唱、合唱与管弦乐队的定稿版，取材于13世纪拉丁继叙咏《圣母悼歌》；传统说法认为创作与幼女约瑟法夭折有关，但21世纪研究对此存疑；1880年12月23日在布拉格首演，由阿道夫·切赫指挥音乐艺术家协会音乐会，独唱为埃莱奥诺拉·埃伦贝格、贝蒂·菲比希、安东宁·瓦夫拉与卡雷尔·切赫；1883年3月10日伦敦首演，1884年3月13日德沃夏克本人在皇家阿尔伯特音乐厅指挥演出。
+  background_source: "中文维基百科《聖母悼歌 (德伏扎克)》条目；定稿时间与存疑说法见 Wikipedia (EN), Stabat Mater (Dvořák)"
   opus: B. 71
   opus_alt: Op. 58
   title_zh: 圣母悼歌
@@ -966,6 +972,9 @@ works:
   version_count: 0
   notes: 约瑟夫·苏克修订版题为《圣三一节赞美诗》
 - id: DVO-B83
+  background: |
+    1878年应出版商西姆罗克之请而作，以勃拉姆斯《匈牙利舞曲》为参照，原为钢琴四手联弹（B.78），同年由作曲家本人改编为管弦乐版（B.83），旋律基本为原创，只借用波希米亚民间舞曲的节奏与风格；管弦乐版第1、3、4首于1878年5月16日在布拉格首演，由阿道夫·切赫指挥，其余曲目同年12月在德累斯顿演出。
+  background_source: "Wikipedia (EN), Slavonic Dances；首演日期见日文维基百科《スラヴ舞曲》条目"
   opus: B. 83
   opus_alt: Op. 46
   title_zh: 斯拉夫舞曲（第一集，八首）
@@ -1225,6 +1234,9 @@ works:
   version_count: 0
   key: F major
 - id: DVO-B108
+  background: |
+    初稿1879年7至9月写成（B.96），1880年4至5月大幅改写、1882年再修订成今版（B.108）；出版商西姆罗克促成此作，德沃夏克向小提琴家约瑟夫·约阿希姆求教并题献给他，原望由约阿希姆首演，但约阿希姆一再拖延；1883年10月14日在布拉格首演，由弗朗齐歇克·翁德日切克独奏、莫日茨·安热尔指挥。
+  background_source: "Wikipedia (EN), Violin Concerto (Dvořák)"
   opus: B. 108
   opus_alt: Op. 53
   title_zh: A小调小提琴协奏曲
@@ -1276,6 +1288,9 @@ works:
   version_count: 0
   notes: 第 4 首出版时被删，以田园曲 B.103 第 1 首替代
 - id: DVO-B112
+  background: |
+    1880年8月27日至10月15日写成，应指挥家汉斯·里希特之请为维也纳爱乐乐团而作并题献给他，原拟由维也纳爱乐首演未果；1881年3月25日在布拉格首演，由阿道夫·切赫指挥捷克爱乐乐团，谐谑曲当场返场；里希特于1882年5月15日在伦敦指挥了该曲。
+  background_source: "Wikipedia (EN), Symphony No. 6 (Dvořák)"
   opus: B. 112
   opus_alt: Op. 60
   title_zh: D大调第六交响曲
@@ -1537,6 +1552,9 @@ works:
   version_count: 0
   notes: 四手联弹；第 5 首《寂静的森林》另有大提琴与钢琴版 B.173（1891）及管弦乐版 B.182（1893）
 - id: DVO-B135
+  background: |
+    1883年受伯明翰音乐节委托而作（经伦敦出版商诺韦洛接洽），据捷克诗人卡雷尔·亚罗米尔·爱尔本的叙事谣曲《婚礼衬衫》写成，1884年4月至11月完成；1885年3月28日在皮尔森首演，由德沃夏克本人指挥，次日又演一场；1885年8月27日在伯明翰音乐节上演，由德沃夏克本人指挥约四百人合唱团与一百五十人乐队。
+  background_source: "英文维基百科《Antonín Dvořák》条目；Antonín Dvořák 官网作品页《The Spectre's Bride, Op. 69, B135》（该曲无独立维基条目）"
   opus: B. 135
   opus_alt: Op. 69
   title_zh: 幽灵的新娘
@@ -1604,6 +1622,9 @@ works:
   key: D minor
   notes: 原为多首叙事曲，现仅第 1 首存世
 - id: DVO-B141
+  background: |
+    1884年12月13日动笔、1885年3月17日完成，受伦敦皇家爱乐协会委托并题献给该协会，动因之一是听了勃拉姆斯第三交响曲；1885年4月22日在伦敦圣詹姆斯厅首演，由德沃夏克本人指挥；初版时按第二交响曲出版。
+  background_source: "Wikipedia (EN), Symphony No. 7 (Dvořák)"
   opus: B. 141
   opus_alt: Op. 70
   title_zh: D小调第七交响曲
@@ -1666,6 +1687,9 @@ works:
   movements: 4
   version_count: 0
 - id: DVO-B147
+  background: |
+    钢琴四手联弹版（B.145）于1886年6月动笔、约一个月写成，管弦乐版（B.147）于1886年11月至1887年1月配器，仍是应西姆罗克在第一集成功后八年的再度索稿；管弦乐版第1、2、7首于1887年1月6日在布拉格首演，由德沃夏克本人指挥；与第一集不同，本集较少用捷克舞曲，更多取材于其他斯拉夫地区的舞曲。
+  background_source: "日文维基百科《スラヴ舞曲》条目；编号对照见 Wikipedia (EN), Slavonic Dances"
   opus: B. 147
   opus_alt: Op. 72
   title_zh: 斯拉夫舞曲（第二集，八首）
@@ -1720,6 +1744,9 @@ works:
   key: D major
   notes: 1892 年管弦乐版 B.175（Op. 86）
 - id: DVO-B155
+  background: |
+    1887年8月18日至10月8日写于维索卡的夏屋，起因是德沃夏克着手修订1872年的第一钢琴五重奏（Op. 5）未果，转而写成全新的同调作品，题献给布拉格大学教授、青年音乐家的资助人博赫丹·诺伊罗伊特博士；1888年1月6日在布拉格鲁道夫音乐厅首演，演出者为卡雷尔·翁德日切克、扬·佩利坎（小提琴）、彼得·马雷什（中提琴）、阿洛伊斯·内鲁达（大提琴）与卡雷尔·科瓦若维奇（钢琴）。
+  background_source: "Wikipedia (EN), Piano Quintet No. 2 (Dvořák)"
   opus: B. 155
   opus_alt: Op. 81
   title_zh: A大调第二钢琴五重奏
@@ -1808,6 +1835,9 @@ works:
   version_count: 0
   key: E-flat major
 - id: DVO-B163
+  background: |
+    1889年8月26日至11月8日写于波希米亚维索卡，是为庆祝他入选波希米亚弗朗茨·约瑟夫科学与文学艺术院而作；1890年2月2日在布拉格鲁道夫音乐厅首演，由德沃夏克本人指挥布拉格国家剧院乐团；同年4月24日由他本人在伦敦指挥英国首演。
+  background_source: "中文维基百科《第8号交响曲 (德沃夏克)》条目"
   opus: B. 163
   opus_alt: Op. 88
   title_zh: G大调第八交响曲《英吉利》
@@ -1952,6 +1982,9 @@ works:
   movements: 1
   version_count: 0
 - id: DVO-B178
+  background: |
+    1893年1月10日至5月24日在纽约写成，是德沃夏克任美国国家音乐学院院长期间受纽约爱乐乐团委托而作；1893年12月16日在纽约卡内基音乐厅首演，由安东·塞德尔指挥纽约爱乐乐团，德沃夏克在场，12月15日曾举行公开排练。
+  background_source: "中文维基百科《第9号交响曲 (德沃夏克)》条目"
   opus: B. 178
   opus_alt: Op. 95
   title_zh: E小调第九交响曲《自新世界》
@@ -1966,6 +1999,9 @@ works:
   key: E minor
   notes: 初版作第五交响曲
 - id: DVO-B179
+  background: |
+    1893年6月8日至23日写于爱荷华州斯皮尔维尔，时值德沃夏克任纽约美国国家音乐学院院长期间的暑假，该镇为捷克移民聚居地，他是经秘书约瑟夫·扬·科瓦日克前往当地的；草稿三天写成、十三天后完成总谱，1893年6月在斯皮尔维尔由德沃夏克本人拉第一小提琴试演；公开首演为1894年1月1日在波士顿，由克奈塞尔四重奏演出，1月13日又在纽约演出。
+  background_source: "Wikipedia (EN), String Quartet No. 12 (Dvořák)"
   opus: B. 179
   opus_alt: Op. 96
   title_zh: F大调第十二弦乐四重奏《美国》
@@ -2005,6 +2041,9 @@ works:
   version_count: 0
   key: G major
 - id: DVO-B184
+  background: |
+    钢琴原版（Op. 98，B.184）于1894年2月19日至3月1日在纽约写成，共五首，1894年由西姆罗克出版，据载可能于1894年12月6日在里赫诺夫由约瑟夫·萨拉奇首演，但文献不足以完全确定；德沃夏克1895年1月起将其改编为管弦乐版（Op. 98b，B.190），管弦乐版生前未演，1910年3月1日在布拉格首演，由卡雷尔·科瓦若维奇指挥捷克爱乐乐团，1911年出版。
+  background_source: "Wikipedia (EN), American Suite"
   opus: B. 184
   opus_alt: Op. 98
   title_zh: A大调组曲《美国》（五首）
@@ -2032,6 +2071,9 @@ works:
   version_count: 0
   notes: 第 1–5 首管弦乐版 B.189（1895）
 - id: DVO-B187
+  background: |
+    1894年夏天德沃夏克与家人在波希米亚维索卡度假时写成，7月19日先写下B大调一首（今为第6首），全集总谱8月27日完成，同年秋由西姆罗克出版；全集共八首钢琴小品，第七首为降G大调、Poco lento e grazioso。
+  background_source: "中文维基百科《幽默曲 (德沃夏克)》条目"
   opus: B. 187
   opus_alt: Op. 101
   title_zh: 幽默曲（八首）
@@ -2057,6 +2099,9 @@ works:
   key: G major
   notes: 摇篮曲与随想曲各一首
 - id: DVO-B191
+  background: |
+    1894年11月8日动笔、1895年2月9日在纽约完成，结尾同年6月回国后在皮塞克改写，是德沃夏克最后一部独奏协奏曲；为友人大提琴家哈努什·维汉而作并题献给他，契机是听了维克托·赫伯特第二大提琴协奏曲1894年3月9日的首演；1896年3月19日在伦敦女王音乐厅首演，由德沃夏克指挥，英国大提琴家利奥·斯特恩独奏（维汉因档期未能出演）。
+  background_source: "Wikipedia (EN), Cello Concerto (Dvořák)"
   opus: B. 191
   opus_alt: Op. 104
   title_zh: B小调大提琴协奏曲
@@ -2211,6 +2256,9 @@ works:
   movements: 1
   version_count: 0
 - id: DVO-B203
+  background: |
+    德沃夏克第九部歌剧，1900年4月22日动笔、同年11月底完成，剧本由雅罗斯拉夫·克瓦皮尔据卡雷尔·亚罗米尔·爱尔本与博热娜·涅姆措娃的童话写成；1901年3月31日在布拉格国家剧院首演，由卡雷尔·科瓦若维奇指挥，鲁热娜·马图罗娃饰水仙女。
+  background_source: "Wikipedia (EN), Rusalka (opera)"
   opus: B. 203
   opus_alt: Op. 114
   title_zh: 水仙女
@@ -2249,6 +2297,9 @@ works:
   version_count: 0
   notes: 德沃夏克去世后由约瑟夫·苏克补完
 - id: DVO-B205
+  background: |
+    清唱剧《圣卢德米拉》（B.144，Op. 71，1885–86年据雅罗斯拉夫·弗尔赫利茨基的剧本写成，1886年10月15日在利兹音乐节首演、德沃夏克本人指挥）的1901年舞台改编版，由德沃夏克与瓦茨拉夫·尤达·诺沃特尼合作改编；舞台版于1901年10月30日在布拉格国家剧院上演，由卡雷尔·科瓦若维奇指挥，鲁热娜·马图罗娃饰卢德米拉。
+  background_source: "Wikipedia (EN), List of compositions by Antonín Dvořák；加泰罗尼亚语维基百科《Saint Ludmila (Dvořák)》条目；Wikipedia (EN), Saint Ludmila (oratorio)"
   opus: B. 205
   opus_alt: Op. 71
   title_zh: 圣卢德米拉（歌剧版）

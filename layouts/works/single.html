@@ -13,6 +13,12 @@
 
   {{ with .Params.notes }}<blockquote>{{ . }}</blockquote>{{ end }}
 
+  {{ with .Params.background }}
+  <h2 class="section-title">创作背景</h2>
+  <div class="article-body"><p>{{ . }}</p></div>
+  {{ with $.Params.background_source }}<p class="background-source">来源：{{ . }}</p>{{ end }}
+  {{ end }}
+
   <h2 class="section-title">💿 名盘演绎版本横向对比</h2>
   {{ partial "version-table.html" . }}
 
