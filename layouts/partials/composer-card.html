@@ -1,6 +1,6 @@
 {{/* 作曲家卡片（首页索引用）。入参：dict "name_zh" "name_original" "url" "count" "status" "blurb"。 */}}
 <article class="composer-card">
-  <h3>{{ if .url }}<a href="{{ .url }}">{{ .name_zh }}</a>{{ else }}{{ .name_zh }}{{ end }}</h3>
+  <h3>{{ if .url }}<a href="{{ .url | relLangURL }}">{{ .name_zh }}</a>{{ else }}{{ .name_zh }}{{ end }}</h3>
   <div class="composer-original">{{ .name_original }}</div>
   <p>{{ .blurb }}</p>
   <div>

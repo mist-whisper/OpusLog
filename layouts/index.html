@@ -26,19 +26,14 @@
 <h2 class="section-title">作曲家索引</h2>
 <p class="section-sub">先做勃拉姆斯全集；德沃夏克与拉威尔随后按同一格式补齐。</p>
 <div class="composer-grid">
-  {{ partial "composer-card.html" (dict "name_zh" "勃拉姆斯" "name_original" "Johannes Brahms (1833–1897)" "url" "/composers/brahms/" "count" (len $brahms) "status" "done" "blurb" "四首交响曲、两首钢琴协奏曲、一首小提琴协奏曲与德意志安魂曲；Op. 1–122 加 WoO，按套计 139 首。") }}
-  {{ partial "composer-card.html" (dict "name_zh" "德沃夏克" "name_original" "Antonín Dvořák (1841–1904)" "url" "/composers/dvorak/" "count" 0 "status" "todo" "blurb" "《自新世界》交响曲、大提琴协奏曲与《斯拉夫舞曲》；全集尚未整理。") }}
-  {{ partial "composer-card.html" (dict "name_zh" "拉威尔" "name_original" "Maurice Ravel (1875–1937)" "url" "/composers/ravel/" "count" 0 "status" "todo" "blurb" "《夜之加斯帕尔》《达芙妮与克洛埃》《波莱罗》；全集尚未整理。") }}
+  {{ partial "composer-card.html" (dict "name_zh" "勃拉姆斯" "name_original" "Johannes Brahms (1833–1897)" "url" "composers/brahms/" "count" (len $brahms) "status" "done" "blurb" "四首交响曲、两首钢琴协奏曲、一首小提琴协奏曲与德意志安魂曲；Op. 1–122 加 WoO，按套计 139 首。") }}
+  {{ partial "composer-card.html" (dict "name_zh" "德沃夏克" "name_original" "Antonín Dvořák (1841–1904)" "url" "composers/dvorak/" "count" 0 "status" "todo" "blurb" "《自新世界》交响曲、大提琴协奏曲与《斯拉夫舞曲》；全集尚未整理。") }}
+  {{ partial "composer-card.html" (dict "name_zh" "拉威尔" "name_original" "Maurice Ravel (1875–1937)" "url" "composers/ravel/" "count" 0 "status" "todo" "blurb" "《夜之加斯帕尔》《达芙妮与克洛埃》《波莱罗》；全集尚未整理。") }}
 </div>
 
-<!-- 3. 勃拉姆斯全集索引（首页即索引，支持按体裁与关键词筛选） -->
-<h2 class="section-title">勃拉姆斯全集索引</h2>
-<p class="section-sub">曲名在上：第一行中文名，第二行英文或原文小字。点击曲名进作品页，版本对照挂在作品页里。译名带“权威来源”或“自译”标注。</p>
-{{ partial "brahms-index.html" . }}
-
-<!-- 4. 最新笔记 -->
+<!-- 3. 最新笔记 -->
 <h2 class="section-title">最新笔记</h2>
-<p class="section-sub">导赏与赏析退到二级目录，完整列表见 <a href="/notes/">笔记</a>。</p>
+<p class="section-sub">导赏与赏析退到二级目录，完整列表见 <a href="{{ "notes/" | relLangURL }}">笔记</a>。</p>
 <div class="archive-list">
   {{ range first 3 ($notes.ByDate.Reverse) }}
     {{ partial "archive-card.html" . }}

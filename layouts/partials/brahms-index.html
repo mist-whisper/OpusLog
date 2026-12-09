@@ -13,7 +13,7 @@
   {{ if $group }}
     <h3 class="genre-heading">{{ .label }}（{{ len $group }} 首）</h3>
     {{ range $group }}
-      {{ $url := printf "/works/brahms/%s/" (lower .id) | relURL }}
+      {{ $url := printf "works/brahms/%s/" (lower .id) | relLangURL }}
       {{ partial "work-row.html" (dict "work" . "url" $url) }}
     {{ end }}
   {{ end }}
