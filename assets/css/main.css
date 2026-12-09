@@ -129,6 +129,10 @@ table.version-table td.stars { color: var(--gold); }
 .section-sub { font-size: 0.88rem; color: var(--muted); }
 .genre-heading { font-size: 1.15rem; color: var(--accent-red); margin: 1.8rem 0 0.8rem 0; border-bottom: 1px solid var(--border-color); padding-bottom: 0.3rem; }
 
+/* ---- 作品页标题（中文大字 + 原文小字，由 CSS 控制字号） ---- */
+article h1.work-title-zh { font-size: 1.6rem; }
+article p.work-title-original { font-size: 1rem; }
+
 /* ---- 移动端断点（只收紧间距与字号，不改配色、不改桌面布局） ---- */
 @media (max-width: 640px) {
   /* 页眉：收紧上下留白，站名与副标题同步缩小 */
@@ -149,6 +153,8 @@ table.version-table td.stars { color: var(--gold); }
   .genre-heading { font-size: 1.05rem; margin: 1.3rem 0 0.7rem 0; }
   .work-title-zh { font-size: 1.1rem; }
   .work-title-original { font-size: 0.8rem; }
+  article h1.work-title-zh { font-size: 1.35rem; }
+  article p.work-title-original { font-size: 0.85rem; }
 
   /* 卡片与网格：间距缩小，元数据面板强制单列 */
   .work-row { padding: 0.85rem 1rem; }
@@ -178,6 +184,7 @@ table.version-table td.stars { color: var(--gold); }
   .site-title { font-size: 1.25rem; }
   .page-title { font-size: 1.2rem; }
   .work-title-zh { font-size: 1.05rem; }
+  article h1.work-title-zh { font-size: 1.2rem; }
   .stat-num { font-size: 1.35rem; }
   table.version-table { font-size: 0.78rem; }
 }
